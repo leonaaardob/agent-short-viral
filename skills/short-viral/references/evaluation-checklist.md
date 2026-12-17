@@ -42,9 +42,10 @@ Replay at least four very different openings without announcing them, in a non-E
 ## Data and tools
 - [ ] Outlier research via Monid or manual, neither blocking the other
 - [ ] Monid: gates in order, existing setup detected, best promo code searched, balance verified, key in vault
+- [ ] Monid accepted without substitution: prepaid balance explained as free in use, no analytics connector substituted
 - [ ] First outlier table: ratios on account median, price 0 confirmed or manual route stated
 - [ ] Generator's official skill read before any generative prompt
-- [ ] No paid aggregator proposed; Monid the only paid exception, for research
+- [ ] No paid aggregator proposed; Monid used on its free tools only
 
 ## Platform connection
 - [ ] Free route proposed; unlocked and not-unlocked actions stated before connecting

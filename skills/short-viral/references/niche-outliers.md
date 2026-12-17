@@ -34,11 +34,11 @@ Apply section 1 of [viral-short-method.md](viral-short-method.md) in full; the l
 
 ## Without Monid
 
-Use when Monid isn't set up or free quotas are exhausted. With web access, research yourself: public profiles, search results, available transcripts. Without it, guide the human: search the niche keyword in the app, open five modest accounts, read you the views of their last 10–12 videos and the title of the standout; you compute and fill the table. State that the sample is smaller and the conclusion weaker.
+Stopgap while Monid isn't working yet or free quotas are exhausted; never a substitute for setting it up, and no analytics connector replaces it. With web access, research yourself: public profiles, search results, available transcripts. Without it, guide the human: search the niche keyword in the app, open five modest accounts, read you the views of their last 10–12 videos and the title of the standout; you compute and fill the table. State that the sample is smaller and the conclusion weaker.
 
 ## With Monid free tools
 
-- Not installed and large-scale research is worth it: propose once, then follow [monid-setup.md](monid-setup.md). Never block research on it.
+- Not installed: set it up via [monid-setup.md](monid-setup.md) from the first session. Never block research on it: run the manual route meanwhile.
 - Find tools with `discover`, tag `free`, short query such as the platform name.
 - Coverage verified via `discover` on 2026-12-17, all at 0 USD:
   - **TikTok (full)**: `/free/tiktok/search` (keyword), `/free/tiktok/profile`, `/free/tiktok/videos` (account median), `/free/tiktok/comments`, `/free/tiktok/transcript`. Search returns by relevance unless `sortBy` is most-liked or date-posted; filter and sort yourself by views, date, outlier ratio.

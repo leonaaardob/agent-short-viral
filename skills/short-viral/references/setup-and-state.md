@@ -42,7 +42,7 @@ The target runtime is an agent with a computer. Verify; never assume.
 | Secrets form / vault | Safe API-key entry | OAuth connectors or MCP only; never keys in chat | "I can't take keys safely here, so we'll only use sign-in connections." |
 | Persistent files or memory | Project state between sessions | End-of-session recap the human pastes back | "Keep this recap and paste it at our next session." |
 | Platform connector or aggregator | Publishing, scheduling, comments, analytics | Manual mode, autonomy level 0: ready-to-post pack | "You'll post yourself for now; everything will be ready to paste." |
-| Monid | Large-scale outlier data | Web or manual outlier research, smaller sample | "Idea research will rely on a smaller sample until Monid is set up." |
+| Monid | Large-scale outlier data | Temporary web or manual outlier research, smaller sample, while the setup is unblocked; never an analytics connector instead | "Idea research will rely on a smaller sample until Monid is set up." |
 | `node` / `npm` | Monid CLI | Monid MCP or connector | none |
 | Network to a platform | Research and publishing on it | Human-side steps | "I can't reach {platform} from here." |
 

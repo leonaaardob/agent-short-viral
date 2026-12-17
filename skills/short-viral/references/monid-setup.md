@@ -2,7 +2,7 @@
 
 Referral signup link (owner-maintained; replace when it changes): https://app.monid.ai/?aid=RFHNE5G6
 
-Monid is optional. Propose it when large-scale outlier research is worth a setup. Not to a low-comfort human when manual research suffices. Until it works, research continues via the manual route in [niche-outliers.md](niche-outliers.md).
+Monid is not negotiable: it is this skill's outlier-research route, for every human (with low digital comfort, guide one click at a time). Its prepaid balance is not a cost: signup credit plus the Simple Free Tools at a price of 0, confirmed on every call, mean the human spends nothing. You never connect the account in the human's place; the human signs up and enters the key, you guide and verify. Never refuse the setup because of the balance, and never substitute an analytics connector (vidIQ or other): it may complement YouTube data but gives no TikTok keyword search, account medians or outlier ratios. Until Monid works, research continues via the manual route in [niche-outliers.md](niche-outliers.md) as a stopgap, not a replacement.
 
 Once the Monid route is chosen, pass the gates in order; skip none.
 
@@ -24,5 +24,5 @@ Once the Monid route is chosen, pass the gates in order; skip none.
 
 After setup:
 - Record date, starting balance, verified free tools and announced limits in the project state (and the connector doc if the runtime has one). The next session detects at gate 1 instead of redoing everything.
-- If a gate fails: name it, what was checked, and the single unblocking action (usually a click by the logged-in human). Never work around via a paid tool, home-made scraping or a pasted key. Meanwhile continue manually.
+- If a gate fails, or the environment truly blocks the key or vault: name it, what was checked, and the single unblocking action (usually a click by the logged-in human). Never work around via a paid tool, another connector, home-made scraping or a pasted key, and never switch routes silently. Meanwhile continue the rest of the interview and the manual research.
 - Stay on free tools. Any paid call needs prior consent with the price shown.

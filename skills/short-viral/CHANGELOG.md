@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.3.1 — 2026-12-17
+- Real-test fix (from v1.0.1): Monid is not negotiable. A prepaid balance is explained as free in use (signup credit, Simple Free Tools at price 0). The human signs up and enters the key; the agent guides and verifies. Refusing the setup over the balance, or substituting an analytics connector such as vidIQ, is forbidden. Real environment blocks are named with one unblocking action, never a silent route switch. Checklist line added.
+
 ## 2.3.0 — 2026-12-17
 - Complete English rendering of the content method embedded as `references/viral-short-method.md`, canonical over every condensed reference: all examples, numbers, studies, timestamps, scripts and the generation prompt kept; only author identity and product names removed. Author's first-person voice and hedges preserved (two independent fidelity audits); header tells the agent the "I" is the author's, never its own experience.
 
