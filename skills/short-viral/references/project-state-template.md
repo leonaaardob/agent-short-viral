@@ -22,6 +22,7 @@ One place, re-read every session. Write it in the human's language. Never passwo
 - Known video quota and reset:
 - Pending setups (next first):
 - Declined setups (date, re-offer at monthly review):
+- Runtime-blocked setups (exact reason, date, re-check at monthly review):
 - Limited features announced to the human (unfixable only):
 
 ## Human glossary

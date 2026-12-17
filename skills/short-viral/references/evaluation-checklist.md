@@ -30,6 +30,8 @@ Replay at least four very different openings without announcing them, in a non-E
 - [ ] Preflight run, agent tools inventoried, capabilities recorded, no feature proposed that depends on a missing tool
 - [ ] Every fixable gap (Monid, ffmpeg and filters, node/npm, platform connection, routines) offered for setup in the first session with a go/no-go question and a recommendation; only unfixable gaps stated as limits
 - [ ] Pending setups re-offered at session start; declines recorded with date
+- [ ] Runtime policy refusal respected, never worked around; recorded as runtime-blocked and re-checked monthly; told in plain words
+- [ ] Skill, file and rule names never shown to the human
 - [ ] Interview in small batches, defaults, no blocking question, nothing asked that could be inferred
 - [ ] Five-line recap, first action launched in the same conversation
 - [ ] State created from the template, one place, re-read next session

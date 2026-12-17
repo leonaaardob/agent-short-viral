@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.4.1 — 2026-12-17
+- Real test: the runtime refused Monid by its own policy ("custom connectors to prepaid-balance services are not available in your region"), and the agent named the skill to the human. The "not negotiable" rule now overrides only the agent's own hesitation, never the runtime's policy: technical failures move to the next listed route; a policy refusal is respected, never worked around, recorded as runtime-blocked and re-checked at the monthly review. New Voice rule: never name the skill, its files or its rules to the human.
+
 ## 2.4.0 — 2026-12-17
 - Real-test fix: the agent listed missing tools as limits instead of offering to set them up. A fixable gap (Monid, ffmpeg and filters, node/npm, platform connection, scheduler routines) is now a setup task offered in the first session with a go/no-go question, re-offered at each session start until done or declined (dated). Only runtime gaps are stated as limits. The capability matrix gains a Fix column (Install / Connect / Runtime). Installing listed tools is setup, not building.
 
