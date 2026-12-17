@@ -1,0 +1,48 @@
+# Production and the publishing pack
+
+## Production route
+
+Pick from the preflight capabilities, budget, time and what the human accepts to show; record it in the state.
+
+| Route | Needs | Use when |
+|---|---|---|
+| Generated | Image and/or video generation, ffmpeg | Default when the runtime has generation models |
+| Filmed | Human's phone camera | Face, hands, product, place; no generation available |
+| Screen capture | Screen recording | Games, software, demos, tutorials |
+| Mixed | Both | Filmed shots plus generated inserts |
+
+Retention mechanics are identical on every route: result-first hook, counters, re-hook, planted twist, final question.
+
+## Official generation-model skills
+
+- Apply when the route uses Muse Image 2 or Muse Video 2. For any other generator, read its official prompting guide before the first prompt, same logic.
+- Four official Meta texts, unmodified, in [sources/meta/](sources/meta/): [muse-image-2-skill.md](sources/meta/muse-image-2-skill.md), [muse-image-2-model-doc.md](sources/meta/muse-image-2-model-doc.md), [muse-video-2-skill.md](sources/meta/muse-video-2-skill.md), [muse-video-2-model-doc.md](sources/meta/muse-video-2-model-doc.md). Sources: https://dev.meta.ai/docs/skills/image-generation.md, https://dev.meta.ai/docs/muse-image.md, https://dev.meta.ai/docs/skills/muse-video-2-guide.md, https://dev.meta.ai/docs/muse-video.md (published 2026-12-16).
+- Before the first generated episode, install them as agent skills from these copies (with consent, as for any third-party text) or read them in place; verify they are found or readable.
+- No image or video prompt goes out without the model's skill read and applied: timed beats; named dialogue, word for word; reference images named by tag; on-screen text spelled out. Video: one request = one clip of 4–30 s, ~10 s is the sweet spot; chain longer sequences by continuation.
+
+## Video quota budget
+
+- **Separate budget.** Verified 2026-12-17: a 1-billion-token bonus pool at 0% use did not lift a video refusal ("Your video limit for the last 7 days has been reached", code `video_daily_budget_exhausted`, weekly window). Tokens never prove a clip will pass.
+- **Count clips before starting**: scenes, likely retakes and tests all count. 7 scenes + 1 retake each = 14 generations, not 7. Reserve that margin before promising a delivery date.
+- **Prioritize series** sharing one generation account: name which episode goes first after a reset; the human decides. One account per series doubles the quota if they choose that.
+- **First refusal = hard stop.** No retry loop, no "let's try the remaining scenes". Say plainly no clip was produced. Meanwhile prepare or check the full kit (prompts, sheet, voiceover, subtitles, pack), then schedule a single retry after the announced reset.
+- **Never promise a return time** the tool doesn't show. The known weekly reset is an upper bound; a rolling cap may free earlier without guarantee. State what's established, what isn't, and plan B: wait, upgrade plan, split series across accounts, or switch the episode to the filmed route.
+
+## Produce
+
+- **Generated**: character sheet first, then vertical scenes with the sheet as reference. Per scene: outfit, face, expression, exact quantities. Phrase what must appear rather than what must not.
+- **Filmed**: phone-doable shot list: vertical frame, light facing a window, mic close to mouth, one take per script line.
+- **Voiceover**: one line per scene, audience language, placed ~0.4 s after scene start; duck ambience under it.
+- **Counters**: burned in at script values; big red centered number at re-hook and twist. If ffmpeg lacks `drawtext`, render text as PNG and composite with `overlay`.
+- **Sound and length**: loudness ~−15 LUFS (`loudnorm`), trim trailing silence, check final length against the paying platform's floor (61 s for TikTok payout).
+- **Frame audit before delivery**: extract frames per scene; check character identity, readable counter, visible script action, planted twist, no stray element breaking the ending. Report failures plainly, including a voiceover you couldn't verify by ear.
+- **Muted test**: watch muted before publishing. If a twist detail shows too early or the hook isn't understood muted, fix it first.
+
+## Publishing pack
+
+- Final video plus an SRT synced to the voiceover, and the exact subtitle lines ready to paste one by one (platform auto-captions get numbers wrong).
+- Recommended title: first caption line on TikTok (no title field); title field on YouTube Shorts.
+- Caption and pinned comment aligned with the video's exact final question; a caption asking something else kills comment answers.
+- Reminders: audience setting ("made for kids" only if the content targets children); AI label; paid-partnership disclosure if any; pin the comment (long press); change nothing else between episodes.
+- Human on phone: send each pack element as its own block, in the order the app asks.
+- Publish yourself only within the autonomy level granted for that account ([platform-connection.md](platform-connection.md)); below it, wait for an explicit green light on that exact post.

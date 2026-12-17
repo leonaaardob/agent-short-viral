@@ -1,0 +1,11 @@
+# Proprietary license
+
+Copyright (c) 2026 Leonardo Balland. All rights reserved.
+
+This skill, its documentation and its own references are the property of Leonardo Balland. No copying, redistribution, resale, sublicensing or public release without the owner's prior written consent.
+
+Use is limited to people and accounts expressly authorized by the owner, for their own activity.
+
+Bundled third-party texts remain the property of their authors:
+- `references/sources/meta/`: Meta, official texts, unmodified
+- `references/pstack/`: Lauren Tan, MIT license, full text in `references/pstack/LICENSE`

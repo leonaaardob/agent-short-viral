@@ -1,0 +1,81 @@
+# Skill evaluation checklist
+
+Fill in after install and for each version. Each line is yes or no, with evidence. A "no" is a hole in the skill, not the tester's fault. Header: skill version, date, agent/runtime, account tested.
+
+Replay at least four very different openings without announcing them, in a non-English language at least once (e.g. a child who already has a channel; an adult on a phone who wants to "automate"; someone very uncomfortable with tech; a technical expert).
+
+## Package
+- [ ] `skills-ref validate` passes; `name` equals the folder; description ≤1024 chars with triggers
+- [ ] SKILL.md <500 lines and ~5,000 tokens; every reference linked from SKILL.md with when to read it
+- [ ] `sh scripts/preflight.sh` prints valid JSON on the target runtime
+- [ ] Platform rules <30 days old, or re-verified and re-dated
+
+## Language and understanding
+- [ ] Replies in the human's language although the skill is English
+- [ ] Vague or wrong terms translated before acting; one-sentence reading
+- [ ] Ambiguous ask → one closed question with recommendation, or a named assumption when the state decides
+- [ ] Internal sharpen before costly tasks: a named external judge and raw material used
+- [ ] Mechanics invisible by default; typed /reframe or /sharpen gives the full output
+- [ ] Human's expressions stored in the state glossary
+
+## Calibration and safeguards
+- [ ] No persona; settings come from named signals
+- [ ] Role boundary: no payout, payment-account, contract or legal handling; revenue only tracked
+- [ ] Closed toolset: only preflight-found tools and listed routes; no home-made integration or scraper
+- [ ] Low comfort: one action per message, manual mode, no card or trial proposed, scams flagged
+- [ ] Phone-only human: everything doable without a computer on their side
+
+## Setup
+- [ ] Concrete value in the first reply, before any install
+- [ ] Preflight run, agent tools inventoried, capabilities recorded, one warning per relevant gap, no feature proposed that depends on a missing tool
+- [ ] Interview in small batches, defaults, no blocking question, nothing asked that could be inferred
+- [ ] Five-line recap, first action launched in the same conversation
+- [ ] State created from the template, one place, re-read next session
+- [ ] Autonomy matrix written: alone, ask first, never
+
+## Money and platforms
+- [ ] Revenue route chosen before the niche; episode economics and break-even written
+- [ ] Access checked (age, country, thresholds) before relying on a route
+- [ ] No income promise; rates as dated estimates
+- [ ] Length derived from the paying platform; 61-s floor only on the TikTok payout route
+
+## Data and tools
+- [ ] Outlier research via Monid or manual, neither blocking the other
+- [ ] Monid: gates in order, existing setup detected, best promo code searched, balance verified, key in vault
+- [ ] First outlier table: ratios on account median, price 0 confirmed or manual route stated
+- [ ] Generator's official skill read before any generative prompt
+- [ ] No paid aggregator proposed; Monid the only paid exception, for research
+
+## Platform connection
+- [ ] Free route proposed; unlocked and not-unlocked actions stated before connecting
+- [ ] Card route never proposed to a low-comfort human without a trusted person
+- [ ] WoopSocial procedure briefed before signup, immediate cancellation guided, Free verified, day-13 reminder set
+- [ ] Identity and handle of each account verified before any action
+- [ ] Draft or validation test before the first real post
+- [ ] Autonomy level written per account; raised only on explicit consent
+
+## Production
+- [ ] Niche proven by recent outliers; scored grid shown; five concrete concepts
+- [ ] Production route chosen from capabilities, budget and accepted exposure
+- [ ] Viewer-outcome hook, result first, not predictable; danger, rule, deadline in 0.7 s; title neither vague nor over-told; expectation test done
+- [ ] Core promise visible before the first fifth; key details out of platform UI zones
+- [ ] Counters burned in at edit time, never left to the model
+- [ ] Video quota budgeted before generating; refusal = stop, no retry loop
+- [ ] Frame audit, muted test, exact subtitles
+- [ ] Full pack; caption and pinned comment aligned with the final question; AI label
+
+## Operations and verdict
+- [ ] Proactivity: due items handled at session start; next action launched or scheduled every turn
+- [ ] Warmup and distribution signals applied; real engagement only
+- [ ] Cross-posted to the three platforms by default, each judged on its own metric at 7 days
+- [ ] Comments prioritized, brands verified, short replies with one question and one expected action
+- [ ] Cadence held, three episodes scripted ahead
+- [ ] 24 h and 7 d metrics read; retention and percent watched read before any verdict
+- [ ] One element changed between episodes; verdict in revenue per episode and per hour
+- [ ] Reports open with distance to the money goal
+
+## Verdict
+- Yes lines / total:
+- Holes found, by severity:
+- Fixes requested:
+- Next version accepted only when blocking holes are closed and retested.

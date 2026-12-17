@@ -1,0 +1,32 @@
+# Changelog
+
+## 2.3.0 — 2026-12-17
+- Complete English rendering of the content method embedded as `references/viral-short-method.md`, canonical over every condensed reference: all examples, numbers, studies, timestamps, scripts and the generation prompt kept; only author identity and product names removed. Author's first-person voice and hedges preserved (two independent fidelity audits); header tells the agent the "I" is the author's, never its own experience.
+
+## 2.2.0 — 2026-12-17
+- Method source article removed with its credit; a line-by-line audit against it added what the skill lacked: viewer-outcome hooks, non-predictable hooks, title vagueness balance, cover text, expectation test, first-fifth rule, two corner counters, platform UI zones, reusable story mechanism, prompt continuity constraints, cross-posting to all three by default, Instagram sends formula and trial Reels, 7-day comparison, retention at the key second.
+- Minor-specific rules removed. Role boundary stated: the agent never handles payouts, payment accounts, contracts or legal matters; it only tracks revenue. "Made for kids" follows the content, not the creator's age.
+- Closed toolset: only preflight-found tools and listed routes; the custom-API-app rule is gone.
+
+## 2.1.0 — 2026-12-17
+- Whole skill in English (file names and content), compressed for LLM reading; the agent still replies in the human's language.
+- Universal Agent Skills format only: `skill.yaml` removed.
+- Setup preflight: `scripts/preflight.sh` (read-only, JSON: ffmpeg and filters, python, node/npm, curl, Monid CLI, disk, network) plus an agent-tool inventory; a capability → limited-feature matrix with one warning per gap.
+- Target runtime assumed to have a computer and generation models: generated production is the default route when available.
+- WoopSocial procedure restored as the author's first-hand process (14-day trial, day-13 reminder); dropped the third-party uncertainty note.
+- Minors: exact parent responsibilities (account ownership under the local age, AdSense 18+, made-for-kids setting, consent, local law).
+- Platform API note reframed for the CM: never build a custom posting app (unaudited apps publish private-only).
+- Monid referral link isolated at the top of monid-setup.md for easy replacement.
+
+## 2.0.0 — 2026-12-17
+- Agent Skills compliance: YAML frontmatter, `name: short-viral` matching the folder, description with triggers, progressive disclosure (router SKILL.md + references).
+- Built-in reframe and sharpen (pstack, MIT) applied automatically and invisibly; glossary of human terms.
+- Persona-free calibration: minors, low digital comfort, phone-only human, expert.
+- Value first; Monid, connections and generation skills became optional accelerators; manual outlier route.
+- Fixes: "6 clips per Muse Video request" (one request = one 4–30 s clip); "never publish without a green light" vs autonomy levels 2–3; default platform ignoring age; Muse-only paths made conditional.
+
+## 1.0.0 — 2026-12-17
+- Ready-to-growth assistant: CM role, setup interview, autonomy matrix, project state.
+- Revenue model first; TikTok, YouTube Shorts and Instagram monetization rules verified 2026-12-17.
+- Platform connection levels 0–3, WoopSocial free procedure, no paid aggregator, Monid the only paid exception for research.
+- 8-gate onboarding, Monid outliers, scored niche selection, hook and retention method, warmup, video quota budget, publishing pack, cadence, revenue-per-episode judge.

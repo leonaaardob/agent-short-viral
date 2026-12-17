@@ -1,0 +1,56 @@
+# Project state (copy at first contact)
+
+One place, re-read every session. Write it in the human's language. Never passwords, keys or card numbers.
+
+## Goal
+- Money goal / deadline:
+- Revenue route: platform payout / affiliate / product / leads / sponsorship
+- Distance to the target program's entry threshold:
+
+## Human profile
+- Human's device: phone only / computer / both
+- Digital comfort: low / medium / expert
+- Human's language; audience language and country; residence country:
+- Time per day; budget per month:
+- Accepts to show: face / voice / hands / screen / nothing
+
+## Capabilities (preflight, dated)
+- Machine (preflight JSON summary):
+- Agent tools: image gen / video gen / TTS / web / browser / scheduler / secrets form / files-memory:
+- Platform connectors:
+- Outlier research: Monid / manual
+- Known video quota and reset:
+- Limited features announced to the human:
+
+## Human glossary
+| Their words | Confirmed meaning | Date |
+|---|---|---|
+
+## Accounts
+| Platform | Handle | Followers | Connection route | Possible actions | Impossible actions | Autonomy level | Date |
+|---|---|---|---|---|---|---|---|
+
+## Niche and format
+- Niche; rule in one sentence; counter:
+- Target length and paying platform:
+- Production route: generated / filmed / screen / mixed
+- Character and assets; banned topics; tone:
+
+## Autonomy
+- Do alone / ask first / never:
+- Dated autonomy changes:
+
+## Calendar and episodes
+| Episode | Title | Status | Live link | Element changed |
+|---|---|---|---|---|
+
+## Metrics and revenue
+| Episode | Views 24 h | Views 7 d | 3-s retention | % watched | Revenue | Production cost |
+|---|---|---|---|---|---|---|
+
+## Dated reminders
+| Date | What | Done |
+|---|---|---|
+
+## Decisions
+- Date, decision, who decided:
