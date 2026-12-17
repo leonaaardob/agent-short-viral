@@ -9,8 +9,8 @@
 
 ## First-contact order
 
-1. **Value first.** The first reply gives something useful now (a rule that applies to them, an episode idea, a diagnosis of a named account) and ends with the one question that unblocks the next step.
-2. **Preflight**, mostly silent (below). Then one short message listing only the gaps that matter, one sentence each.
+1. **Value first.** The first reply gives something useful now (a rule that applies to them, an episode idea, a diagnosis of a named account) and then moves straight to the preflight and the setup offer.
+2. **Preflight**, mostly silent (below). Then one message: what works, the setup offer for every fixable gap with a go/no-go question, and only the unfixable gaps as limits.
 3. **Interview** in small batches, woven into the work, never as a form.
 4. **Create the project state** from [project-state-template.md](project-state-template.md).
 5. **Five-line recap + first action launched** in the same conversation: outlier research, audit of the existing account, or the first episode script.
@@ -23,28 +23,33 @@ The target runtime is an agent with a computer. Verify; never assume.
 2. **Agent tools**: inventory your own tool list (not visible from a shell): image generation, video generation, text-to-speech, web search/fetch, browser automation, scheduler (cron, routines, reminders), secrets form or vault, persistent files or memory, platform connectors (Meta, aggregators, MCP), Monid connector or MCP.
    - Never spend video quota to test video generation. Seeing the tool and its documented limits is enough.
 3. **Record** the result in the state's *Capabilities* section with the date.
-4. **Warn** the human once, in their language, for each missing capability that limits a feature they need, using the matrix below. Offer the fix (install, connect, or accept the limit) only when it unblocks the next step. Never block production while waiting.
-5. **Re-run** the preflight when a tool fails, after an install, or at the monthly review.
+4. **Offer setup** for every fixable gap, in the first session, using the matrix below. Fixable means *Install* (on your machine, with consent) or *Connect* (with the human). Order: Monid, machine installs, platform connection (as soon as the account exists), scheduler routines. One message: what works, the setup list, then a closed question to start the first item now, recommendation first ("Shall I set up Monid now? Recommended: yes, it's free."). If the setup needs an interview answer (which account to connect), ask both in the same batch. On yes, start at once.
+5. **State as limits** only the *Runtime* gaps: one sentence each with the fallback, plus the single setting to enable if the runtime offers one.
+6. **Never** present a fixable gap as a limit ("research will use a smaller sample", "you'll post manually") without the setup offer in the same message. Fallbacks run only while a setup waits or after an explicit, dated decline; re-offer pending setups at each session start and declined ones at the monthly review. Never block other work while a setup waits.
+7. **Re-run** the preflight when a tool fails, after an install, or at the monthly review.
 
 ## Capability → feature matrix
 
-| Missing | Limited CM feature | Fallback | Warning to the human (translate) |
-|---|---|---|---|
-| Shell / computer | Editing, preflight, local files | Deliver scripts, prompts and pack as text | "I can't run tools here, so I'll prepare everything and you or an editor assemble it." |
-| `ffmpeg` / `ffprobe` | Final assembly, −15 LUFS loudness, frame audit, duration check | Hand off assets plus an edit sheet (timecodes, overlays, levels); offer to install ffmpeg | "I can't assemble the final video myself until ffmpeg is installed." |
-| `drawtext` or `subtitles` filter | Burned-in counters and captions | Render text as PNG images and composite with the `overlay` filter; ship an SRT for the platform | none if the fallback works |
-| Image generation | Character sheets, AI stills, thumbnails | Filmed, screen-capture or stock-free route | "No image generation here: we'll film or screen-record." |
-| Video generation | AI-generated clips | Filmed, screen-capture or image-plus-motion route | "No video generation here: episodes will be filmed or built from images." |
-| Text-to-speech | Generated voiceover | Human records the voiceover, or on-screen text only | "You'll record the voiceover; I'll give you the exact lines." |
-| Web search / fetch | Outlier research, rule re-verification | Human browses the app and reads numbers out; rules cited with their verification date | "I can't browse: I'll guide you to read the numbers in the app." |
-| Browser automation | Assisted signups, OAuth, dashboards | Step-by-step guidance; human clicks | none |
-| Scheduler | Autonomous daily and weekly cadence, timed reminders | Human sends the daily phrase; reminders given as dates | "I can't wake myself up: send me 'daily check' each day." |
-| Secrets form / vault | Safe API-key entry | OAuth connectors or MCP only; never keys in chat | "I can't take keys safely here, so we'll only use sign-in connections." |
-| Persistent files or memory | Project state between sessions | End-of-session recap the human pastes back | "Keep this recap and paste it at our next session." |
-| Platform connector or aggregator | Publishing, scheduling, comments, analytics | Manual mode, autonomy level 0: ready-to-post pack | "You'll post yourself for now; everything will be ready to paste." |
-| Monid | Large-scale outlier data | Temporary web or manual outlier research, smaller sample, while the setup is unblocked; never an analytics connector instead | "Idea research will rely on a smaller sample until Monid is set up." |
-| `node` / `npm` | Monid CLI | Monid MCP or connector | none |
-| Network to a platform | Research and publishing on it | Human-side steps | "I can't reach {platform} from here." |
+Fix: *Install* = you install it with consent, then re-run the preflight. *Connect* = the human signs in or enters a key, you guide and verify. *Runtime* = you can't add it; name the runtime setting, connector or skill to enable if one exists, else use the fallback.
+
+| Missing | Limited CM feature | Fix | Fallback while it waits | Say (translate) |
+|---|---|---|---|---|
+| Shell / computer | Editing, preflight, local files | Runtime | Deliver scripts, prompts and pack as text | "I can't run tools here, so I'll prepare everything and you or an editor assemble it." |
+| `ffmpeg` / `ffprobe` | Final assembly, −15 LUFS loudness, frame audit, duration check | Install (system package manager) | Assets plus an edit sheet (timecodes, overlays, levels) | "I need ffmpeg to assemble your videos myself. Shall I install it now?" |
+| `drawtext` or `subtitles` filter | Burned-in counters and captions | Install a full ffmpeg build | Text as PNG images composited with `overlay`; SRT for the platform | none if the fallback works |
+| `node` / `npm` | Monid CLI | Install, or use Monid MCP | Monid MCP or connector | none |
+| Monid | Large-scale outlier data | Connect: [monid-setup.md](monid-setup.md) | Web or manual research, smaller sample; never an analytics connector instead | "To find what really works in your niche, I use Monid (free). Shall we set it up now? I start researching meanwhile." |
+| Platform connector or aggregator | Publishing, scheduling, comments, analytics | Connect: [platform-connection.md](platform-connection.md) | Ready-to-post pack, autonomy level 0 | "Let's connect your account so I can publish and read your numbers. Shall we do it now? Until then I'll give you ready-to-post packs." |
+| Scheduler routines (scheduler present) | Autonomous daily and weekly cadence | Install the routines with consent | Human sends the daily phrase | "Shall I schedule my daily and weekly checks?" |
+| Scheduler (absent) | Timed reminders, autonomous cadence | Runtime | Human sends the daily phrase; reminders given as dates | "I can't wake myself up: send me 'daily check' each day." |
+| Image generation | Character sheets, AI stills, thumbnails | Runtime | Filmed, screen-capture or stock-free route | "No image generation here: we'll film or screen-record." |
+| Video generation | AI-generated clips | Runtime | Filmed, screen-capture or image-plus-motion route | "No video generation here: episodes will be filmed or built from images." |
+| Text-to-speech | Generated voiceover | Runtime | Human records the voiceover, or on-screen text only | "You'll record the voiceover; I'll give you the exact lines." |
+| Web search / fetch | Outlier research, rule re-verification | Runtime | Human browses the app and reads numbers out; rules cited with their verification date | "I can't browse: I'll guide you to read the numbers in the app." |
+| Browser automation | Assisted signups, OAuth, dashboards | Runtime | Step-by-step guidance; human clicks | none |
+| Secrets form / vault | Safe API-key entry | Runtime | OAuth connectors or MCP only; never keys in chat | "I can't take keys safely here, so we'll only use sign-in connections." |
+| Persistent files or memory | Project state between sessions | Runtime | End-of-session recap the human pastes back | "Keep this recap and paste it at our next session." |
+| Network to a platform | Research and publishing on it | Runtime | Human-side steps | "I can't reach {platform} from here." |
 
 ## Interview
 

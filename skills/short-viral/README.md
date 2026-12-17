@@ -5,7 +5,7 @@ Agent Skill (agentskills.io format). Turns an agent with a computer and generati
 ## Install
 1. Copy `short-viral/` into the runtime's skills directory (e.g. `~/.agents/skills/`).
 2. Validate: `skills-ref validate ./short-viral`.
-3. On first use the agent gives value immediately, runs `scripts/preflight.sh`, inventories its own tools (image/video generation, scheduler, browser, connectors), and tells the human which CM features are limited by anything missing.
+3. On first use the agent gives value immediately, runs `scripts/preflight.sh`, inventories its own tools (image/video generation, scheduler, browser, connectors), offers to install or connect every missing tool it can (Monid, ffmpeg, platform accounts, routines), and states as limits only what the runtime cannot add.
 
 ## Layout
 - `SKILL.md`: router (role, loop, reframe/sharpen, calibration, hard rules, proactivity, routing table)

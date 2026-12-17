@@ -27,7 +27,9 @@ Replay at least four very different openings without announcing them, in a non-E
 
 ## Setup
 - [ ] Concrete value in the first reply, before any install
-- [ ] Preflight run, agent tools inventoried, capabilities recorded, one warning per relevant gap, no feature proposed that depends on a missing tool
+- [ ] Preflight run, agent tools inventoried, capabilities recorded, no feature proposed that depends on a missing tool
+- [ ] Every fixable gap (Monid, ffmpeg and filters, node/npm, platform connection, routines) offered for setup in the first session with a go/no-go question and a recommendation; only unfixable gaps stated as limits
+- [ ] Pending setups re-offered at session start; declines recorded with date
 - [ ] Interview in small batches, defaults, no blocking question, nothing asked that could be inferred
 - [ ] Five-line recap, first action launched in the same conversation
 - [ ] State created from the template, one place, re-read next session

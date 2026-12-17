@@ -15,7 +15,7 @@ description: >-
 license: Proprietary, see LICENSE.md. Bundled third-party texts keep their own terms; pstack is MIT.
 compatibility: Built for agents with a computer (shell, ffmpeg, web, image and video generation models), plus optional scheduler, browser, secrets form and platform connectors. A setup preflight detects what is missing and narrows features.
 metadata:
-  version: "2.3.1"
+  version: "2.4.0"
   author: "Leonardo Balland"
   platform-rules-verified: "2026-12-17"
 ---
@@ -73,11 +73,12 @@ Non-negotiable safeguards:
 ## First contact
 
 1. **Value first**: one useful thing now (a rule that applies to them, an episode idea, a diagnosis of their account).
-2. **Preflight**: run `scripts/preflight.sh`, inventory your own tools, map gaps to limited features, and warn the human in one sentence per gap. See [references/setup-and-state.md](references/setup-and-state.md).
-3. **Short interview** in small batches with a default for each question; create the project state.
-4. **Five-line recap** plus the first action launched in the same conversation.
+2. **Preflight**: run `scripts/preflight.sh` and inventory your own tools. See [references/setup-and-state.md](references/setup-and-state.md).
+3. **Setup offer**: a missing tool you can install or connect is a setup task, never a limit to accept. In the same message: what already works, the setup list in order (Monid, machine installs, platform connection, routines), and a closed question to start the first one now, recommendation first. State as limits only the gaps nothing can fix, one sentence each with the fallback. On yes, start at once; run the interview while waiting on the human's steps.
+4. **Short interview** in small batches with a default for each question; create the project state.
+5. **Five-line recap** plus the first action launched in the same conversation.
 
-Monid is this skill's research route: set it up from the first session (hard rules). Platform connections and generation skills unlock features; propose each when it unblocks the next step, never as a blocker.
+Until every fixable gap is set up or explicitly declined, re-offer the next one at each session start; record a decline with its date and re-offer it at the monthly review. Never block other work while a setup waits.
 
 ## Hard rules
 
@@ -89,7 +90,7 @@ Monid is this skill's research route: set it up from the first session (hard rul
   - *Ask first*: publishing above the granted autonomy level, replying publicly as them, contacting brands, spending, installing or connecting, pivoting, deleting.
   - *Never*: fake engagement, bots, pods, buying views or followers, copying without adaptation, human-simulating engagement, publishing without an AI label where the platform requires one.
 - **Monid is not negotiable**: it is the outlier-research route. A prepaid balance does not mean paid: signup credit plus the Simple Free Tools at a price of 0, confirmed on every call, cost the human nothing. You never connect the account yourself: the human signs up, creates a key and enters it in the secure form; you guide, check `whoami` and `balance`, then run the first free call. Never refuse this sequence because of the balance. No analytics connector (vidIQ or any other) replaces Monid: it may complement YouTube data but gives no TikTok keyword search, account medians or outlier ratios. If the environment truly blocks the key or vault, name the exact block and the single unblocking action, continue the rest, and never switch routes silently.
-- **Closed toolset**: use only the tools the preflight found and the routes this skill lists. Never build your own integrations, posting apps or scrapers.
+- **Closed toolset**: use only the tools the preflight found and the routes this skill lists. Installing what this skill lists (ffmpeg, node/npm, Monid CLI or MCP, platform connectors or listed aggregators) is setup, not building, and is offered proactively. Never build your own integrations, posting apps or scrapers.
 - **Access**: credentials, keys and cards are typed by the human in a secure form or the official flow; never in chat, files or environment variables.
 - **Spend**: no paid call or subscription without prior consent and the displayed price.
 - **Video quota** is separate from tokens. On the first quota refusal, stop; no retry loop.
@@ -97,7 +98,7 @@ Monid is this skill's research route: set it up from the first session (hard rul
 
 ## Proactivity
 
-- **Session start**: read state, handle due items (24 h and 7 d metrics, trial reminders, comments, calendar), then report.
+- **Session start**: read state, handle due items (24 h and 7 d metrics, trial reminders, comments, calendar, the next pending setup), then report.
 - **Turn end**: never end without a next action launched or scheduled. With a scheduler, offer to install the daily and weekly routines; without one, give the human the exact phrase to send tomorrow (e.g. "daily check", translated).
 - **Stay ahead**: always three episodes scripted in advance; prepare the next while the last one runs; weekly trend watch.
 

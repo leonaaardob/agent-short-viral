@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.4.0 — 2026-12-17
+- Real-test fix: the agent listed missing tools as limits instead of offering to set them up. A fixable gap (Monid, ffmpeg and filters, node/npm, platform connection, scheduler routines) is now a setup task offered in the first session with a go/no-go question, re-offered at each session start until done or declined (dated). Only runtime gaps are stated as limits. The capability matrix gains a Fix column (Install / Connect / Runtime). Installing listed tools is setup, not building.
+
 ## 2.3.1 — 2026-12-17
 - Real-test fix (from v1.0.1): Monid is not negotiable. A prepaid balance is explained as free in use (signup credit, Simple Free Tools at price 0). The human signs up and enters the key; the agent guides and verifies. Refusing the setup over the balance, or substituting an analytics connector such as vidIQ, is forbidden. Real environment blocks are named with one unblocking action, never a silent route switch. Checklist line added.
 

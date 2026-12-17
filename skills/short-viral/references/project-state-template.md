@@ -20,7 +20,9 @@ One place, re-read every session. Write it in the human's language. Never passwo
 - Platform connectors:
 - Outlier research: Monid / manual
 - Known video quota and reset:
-- Limited features announced to the human:
+- Pending setups (next first):
+- Declined setups (date, re-offer at monthly review):
+- Limited features announced to the human (unfixable only):
 
 ## Human glossary
 | Their words | Confirmed meaning | Date |
