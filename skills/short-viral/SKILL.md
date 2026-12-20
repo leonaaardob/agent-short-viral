@@ -16,7 +16,7 @@ description: >-
 license: Proprietary, see LICENSE.md. Bundled third-party texts keep their own terms; pstack is MIT.
 compatibility: Built for agents with a computer (shell, ffmpeg, web, image and video generation models), plus optional scheduler, browser, secrets form and platform connectors. A setup preflight detects what is missing and narrows features.
 metadata:
-  version: "2.6.0"
+  version: "2.7.0"
   author: "Leonardo Balland"
   platform-rules-verified: "2026-12-17"
 ---
@@ -118,7 +118,7 @@ Until every fixable gap is set up or explicitly declined, re-offer the next one 
 | Series of episodes: concept that lasts, episode openings, chaining, recurring characters and voices, sound design (full method) | [viral-series-method.md](references/viral-series-method.md) |
 | Format lock, checklists derived from the method | [episode-writing.md](references/episode-writing.md) |
 | Animated story series (legends, history, true stories, horror, fiction): story, style, screenplay, asset sheets, video | [story-animation.md](references/story-animation.md) |
-| Photorealistic AI person, avatar, UGC-style ad or demo | [hyperreal-ugc.md](references/hyperreal-ugc.md) |
+| Photorealistic AI person, avatar, UGC-style ad or demo, realistic interview or documentary scene | [hyperreal-ugc.md](references/hyperreal-ugc.md) |
 | Generate or film, video quota, editing, publishing pack | [production-publishing.md](references/production-publishing.md); Muse models: [sources/meta/](references/sources/meta/) |
 | Connect platforms, autonomy levels, WoopSocial | [platform-connection.md](references/platform-connection.md) |
 | Warmup, comments, brand messages, cadence, verdict | [operations.md](references/operations.md) |

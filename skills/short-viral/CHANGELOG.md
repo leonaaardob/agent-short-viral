@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.7.0 — 2026-12-20
+- `hyperreal-ugc.md` section 6b, rewritten from a creator's Muse Video 2 realism tests: human friction over spectacle, J-cut talk, explicit framing, one physical emotion per timed segment, reference image for mood only, three emotion patterns (two-step reveal, physical reason for determination, place completes the thought), a prompt skeleton, broadcast vs phone look, voice comparison, and no invented interview presented as real.
+
 ## 2.6.0 — 2026-12-20
 - New canonical `references/viral-series-method.md`: complete English rendering of the method author's series article (10-episode animated series case): ritual gesture the viewer finishes, concept with a price, hook images per sentence, irony, center-of-screen test, planting the next episode, newcomer-proof openings, episode grid, character consistency tests and markers, mouth and blink animation, voice files and takes, emotion tags, heartbeat and silence sound design, a ready-to-test series with script and prompt. Author identity and product names removed.
 - Condensed series checklist in `episode-writing.md`; routing, glossary, story-animation and checklist updated.

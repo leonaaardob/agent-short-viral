@@ -53,6 +53,7 @@ Replay at least four very different openings without announcing them, in a non-E
 - [ ] Series: series method read in full; concept has a price; episode N+1 opening written before N is finished and planted in N; each opening passes the newcomer test; same voices and character markers across episodes
 - [ ] Animated story: candidates from outlier mechanisms; style bible locked with self-generated frames, no studio or artist names; screenplay and asset bible approved before video quota is spent; method A or B chosen by capability and quota
 - [ ] True story: facts sourced and dated; no realistic simulation of real victims describing their death; horror without gore in thumbnail or first seconds; never "made for kids"
+- [ ] Realistic scene prompt: framing set, one physical emotion per timed segment, reference image used for mood only, one look (broadcast sharp or phone grain); invented interview never presented as real
 - [ ] Realistic AI person: brief before generation; demo only, no lived-experience claim; close-up pass; text removed from references; one change per failed take; QC pass/fail; AI label
 - [ ] No paid aggregator proposed; Monid used on its free tools only
 

@@ -11,6 +11,7 @@ Use for any video starring a photorealistic AI person: UGC-style product demos, 
 - 4. Character
 - 5. Product in hand
 - 6. Shot list and video prompt
+- 6b. Directing realism: framing, emotion, reference, timings
 - 7. Voice and sound
 - 8. Post-production
 - 9. Quality check
@@ -69,6 +70,27 @@ Viewers judge a clip in 1–2 seconds, then hunt for flaws (a Berkeley study cit
 - Each time block: one action plus one line. Closing hold line: exact identity and product from the references, stable face, no jitter. End with a ban list (beauty filters, skin smoothing, cinematic effects). Never "4K ultra HD cinematic": it fights realism.
 - Generate in batches, keep the best take. When a take fails, change ONE thing and log what fixed it: the log becomes the prompt library.
 - Ambient sound only for silent clips. For dialogue: clean voice at generation, room tone added at edit.
+
+## 6b. Directing realism: framing, emotion, reference, timings
+
+Field notes from a creator's Muse Video 2 tests (2026-12-18), rewritten. Realism comes from the writing, not the model: direct like a film director and be as precise as possible.
+
+- **Human friction, not spectacle**: hesitation, awkwardness, micro-expressions, ambient noise, an imperfect camera. Start the talk before the clip begins and let it run past the cut (a J-cut feel), never a clean "speech from silence".
+- **1. Frame it yourself**: shot size, handheld, camera angle (e.g. slight low angle), where the mic enters (held in from the frame edge by an interviewer never seen). Unframed, the model frames for you, and it shows.
+- **2. One precise, physical emotion per segment**: not "he's happy" but "out of breath, smile trembling, voice breaking".
+- **3. Reference image for mood and composition only**: a still sets light, framing and atmosphere; the people, outfits and props in the prompt are invented. It never copies the persons in it.
+- **4. Time it**: segments such as 0–6 / 6–10 / 10–15 s. Without timings the model spreads the emotion over the whole clip; with them it acts, breathes and leaves silences.
+
+**Three emotion patterns** (each a 15 s, 3-segment interview):
+- **Two-step reveal**: pure joy first, then let it tip; the viewer must feel the exact moment the smile trembles. The tipping point makes it true, not the tears. (Case: a champion's post-fight interview; joy, then the dedication that breaks his voice.)
+- **A physical reason for determination**: the character doesn't declare ambition into the void; they look at the place behind (where they come from), then back to camera (where they're going). Determination becomes a gaze, not a slogan. (Case: an amateur player by a suburban pitch, looking at the tower blocks.)
+- **The place completes the thought**: no big speech; a breath, hands wiped, a glance at someone in the blurred background; the set (steam, dishes, copper pans) carries the emotion. (Case: a family-restaurant chef at the end of service, glancing at his daughter.)
+
+**Prompt skeleton**: format and look (e.g. live sports broadcast, documentary, aspect ratio, length, realistic render, place); character (age, build, skin, hair, outfit with no real logos, marks such as sweat or a cut, key prop); framing (shot size, camera, angle, mic from which edge, who stays unseen, blurred background action); setting and light; timed segments, each with one physical emotion, the gesture and the exact line with accent; sound (ambience level over time, audible breathing, voice character, precise lip sync, music or none); image finish (no text or logos on screen).
+
+**Look**: broadcast and documentary scenes are sharp, no grain; the phone-UGC look keeps the post-production of section 8. Pick one per video.
+
+**Honesty**: one iteration showed inconsistencies; fix them by making the prompt more precise, one change per take (section 6). The tester still found a dedicated voice tool better than the video model's native voices: when the runtime has one, compare on 3 s and keep the better voice (section 7). A realistic invented interview is never presented as a real event or a real person; AI label always.
 
 ## 7. Voice and sound
 
