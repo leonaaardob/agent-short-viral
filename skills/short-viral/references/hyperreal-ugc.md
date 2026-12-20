@@ -12,6 +12,7 @@ Use for any video starring a photorealistic AI person: UGC-style product demos, 
 - 5. Product in hand
 - 6. Shot list and video prompt
 - 6b. Directing realism: framing, emotion, reference, timings
+- 6c. Ad formats and the full shot-list prompt
 - 7. Voice and sound
 - 8. Post-production
 - 9. Quality check
@@ -46,6 +47,7 @@ Viewers judge a clip in 1–2 seconds, then hunt for flaws (a Berkeley study cit
 - Formats: demo, explainer, walkthrough only. The character shows what the product does.
 - Never a fictional testimonial: no claim of lived use or personal results ("I tried it for a month", dated results, "my hair has never been like this"). An AI person claiming experience is a fake testimonial: advertising rules (e.g. the FTC's) ban it, and the platform AI label is mandatory anyway.
 - Verify every claim against what the product demonstrably does before generating the voice.
+- A generated video can show anything: never generate a test, result or before/after the real product hasn't been shown to achieve (ask the human for proof: their own footage, lab data, reviews). A scripted skit around a real, verified effect is a demo; an invented effect is a false claim.
 - Never build a character from a real person's face or voice without their documented consent. With it, the likeness may front demos, never a testimonial that person didn't give. Tell the human plainly that a fake testimonial is banned by the platforms; no legal talk (role boundary).
 
 ## 4. Character
@@ -91,6 +93,36 @@ Field notes from a creator's Muse Video 2 tests (2026-12-18), rewritten. Realism
 **Look**: broadcast and documentary scenes are sharp, no grain; the phone-UGC look keeps the post-production of section 8. Pick one per video.
 
 **Honesty**: one iteration showed inconsistencies; fix them by making the prompt more precise, one change per take (section 6). The tester still found a dedicated voice tool better than the video model's native voices: when the runtime has one, compare on 3 s and keep the better voice (section 7). A realistic invented interview is never presented as a real event or a real person; AI label always.
+
+## 6c. Ad formats and the full shot-list prompt
+
+Field tests of Muse Video 2 by an ad-generation company (1,000+ videos on day one, 2026-12-17), rewritten. Every person and product in their ads was invented; for a real product, every effect shown must be one the product really has (section 3).
+
+**What the model does well**: realistic UGC (uneven skin, flat phone light, messy rooms), facial reactions (flinch, squint, distraction, looking away), camera that drifts and reframes late, a whole edited reel from one prompt (timed hard cuts, up to 30 s), and continuation of a finished clip from its last frame (e.g. 30 s, then about 15 s more).
+
+**Prompt blocks, in this order**:
+- FORMAT: length, 9:16, who holds the phone (self on front camera, propped on a counter, a friend on the back camera), number of shots and the exact second of every hard jump cut; framing, distance and angle change at each cut; each shot is one continuous take.
+- CHARACTER: "the person in Image 1", then one outfit. Say the sheet is for identity only: don't copy its background, pose, clothes or multi-view layout; only one of them in the video. Real skin (pores, shine). Without a character image, describe the person fully in the prompt.
+- PRODUCT: "the exact product in Image N", reference only, not the first frame, its backdrop never appears. Shape, size relative to the body, colors, exact label text, how it opens and is used. Say which part moves and which stays still (only the brush head spins). Count objects ("one shoe only", "exactly two patches"). For a product that changes state, give each state its own time (wet, then set to a film, then peeled to a tint); "she applies it" makes the model guess.
+- SETTING: one real, lived-in room, the same in every shot; nothing else with a brand or readable label.
+- LIGHT: one source (or a few named ones) and which side of the face it hits.
+- SHOTS: time range, framing, one simple action, one line in quotes.
+- HUMAN DETAILS: eyes leave the lens (screen, mirror, product, room) and come back only when a line lands; uneven blinks, breaths before lines, small swallows; one hand holds the phone in selfie shots, so one free hand and one hand action per shot.
+- AUDIO: phone mic, accent, room echo that changes with the room, the room's own sounds, an off-screen second voice if any (never shown). No music.
+- LOCKS: same person, outfit, room and light in every shot; object counts; where the product is in each shot; lines spoken once each, in order, exactly as written, nothing added.
+- AVOID: captions, on-screen text, other brands, a second product or copy of the person, a visible phone, blurred background, studio light, gimbal smoothness, beauty-filter skin, extra fingers.
+
+Phone look in the prompt: flat phone HDR, mild sharpening, grain in dark rooms, exposure adjusting between rooms, deep focus. When the look is generated this way, apply section 8 only where a frame still looks too clean.
+
+**Six formats** (each one a mechanism; transpose to the product):
+1. **Guilty confession**: the product is the creator's embarrassing problem, so they never sound like they sell it, and its qualities slip out (heavy, warm). Start mid-sentence, end mid-word.
+2. **Step-by-step demo**: one take, phone propped on the counter; write every state of the product with its own time.
+3. **Stress test**: open on the hardest test the product honestly passes, in the first 3 seconds; name the product later (around 6 s); then raise the stakes with a second test.
+4. **Half-clean shot**: first frame shows before and after in one object (half muddy, half clean); the viewer understands before a word.
+5. **Bad morning**: give the product one true, small downside and let the creator say it aloud ("it drips"); it makes the good line easier to believe.
+6. **The friend films you**: for anything worn or carried; the back camera shows the full outfit and both hands, and gives a reason to keep looking away from the lens. Typically 20 s, 5 shots.
+
+Endings: cut off mid-word or mid-motion, or end on a silent reaction to an off-screen line. Recurring beats across formats: a whispered aside, an off-screen partner who is never shown, a last-second twist.
 
 ## 7. Voice and sound
 

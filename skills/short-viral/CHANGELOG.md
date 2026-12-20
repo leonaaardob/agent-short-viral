@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.8.0 — 2026-12-20
+- `hyperreal-ugc.md` section 6c, rewritten from an ad company's Muse Video 2 field tests: what the model does well, the full prompt block order (format with exact cut times, identity-only character sheet, product physics, counts and timed states, locks, avoid), phone look in the prompt, six ad formats (guilty confession, step-by-step demo, stress test, half-clean shot, bad morning with one true downside, friend films you), endings. Section 3: never generate a test or result the real product hasn't been shown to achieve.
+
 ## 2.7.0 — 2026-12-20
 - `hyperreal-ugc.md` section 6b, rewritten from a creator's Muse Video 2 realism tests: human friction over spectacle, J-cut talk, explicit framing, one physical emotion per timed segment, reference image for mood only, three emotion patterns (two-step reveal, physical reason for determination, place completes the thought), a prompt skeleton, broadcast vs phone look, voice comparison, and no invented interview presented as real.
 

@@ -16,7 +16,7 @@ description: >-
 license: Proprietary, see LICENSE.md. Bundled third-party texts keep their own terms; pstack is MIT.
 compatibility: Built for agents with a computer (shell, ffmpeg, web, image and video generation models), plus optional scheduler, browser, secrets form and platform connectors. A setup preflight detects what is missing and narrows features.
 metadata:
-  version: "2.7.0"
+  version: "2.8.0"
   author: "Leonardo Balland"
   platform-rules-verified: "2026-12-17"
 ---
