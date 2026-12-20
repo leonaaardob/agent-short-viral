@@ -64,6 +64,12 @@ check_bin npm npm --version
 check_bin curl curl --version
 check_bin monid_cli monid --version
 
+stt=""
+for b in whisper whisper-cli whisper-cpp; do
+  if has "$b"; then stt="$b"; break; fi
+done
+if [ -n "$stt" ]; then emit whisper true "$stt found"; else emit whisper false "no whisper, whisper-cli or whisper-cpp in PATH"; fi
+
 if [ -d "$WORK_DIR" ] && [ -w "$WORK_DIR" ]; then
   free_mb=$(df -Pm "$WORK_DIR" 2>/dev/null | awk 'NR==2 {print $4}')
   emit work_dir_writable true "$WORK_DIR, ${free_mb:-?} MB free"

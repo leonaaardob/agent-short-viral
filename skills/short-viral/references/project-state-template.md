@@ -38,6 +38,11 @@ One place, re-read every session. Write it in the human's language. Never passwo
 - Target length and paying platform:
 - Production route: generated / filmed / screen / mixed
 - Character and assets; banned topics; tone:
+- Style bible (animated series): style prompt, style-frame files:
+- Asset bible: IDs → files (CHAR-, ENV-, PROP-):
+- Realistic characters: sheet file, voice tool and voice reference, voice direction, product pack:
+- Sources (true stories): fact → dated source:
+- Prompt log: failed take → the one change that fixed it:
 
 ## Autonomy
 - Do alone / ask first / never:

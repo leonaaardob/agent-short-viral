@@ -5,17 +5,18 @@ description: >-
   vertical videos on TikTok, YouTube Shorts, Instagram Reels, Facebook and
   Threads, for any niche, account, age or skill level. Revenue route first,
   dated monetization rules, niches proven by outlier data, hook and retention
-  scripting, AI-generated or filmed production, manual or connected publishing,
+  scripting, AI-generated or filmed production (animated stories, hyperrealistic
+  AI characters and UGC ads included), manual or connected publishing,
   comments, cadence, revenue-per-episode verdicts. Built-in reframe and sharpen
   turn vague requests into precise tasks. Use whenever the user wants views, to
   go viral, grow or monetize a channel, get paid by TikTok or YouTube, automate
   or manage a social account, find a niche or video idea, write a hook, or
-  mentions shorts, reels or TikToks, in any language and even in vague or wrong
-  terms.
+  mentions shorts, reels, TikToks, story or horror animations, AI avatars or
+  UGC, in any language and even in vague or wrong terms.
 license: Proprietary, see LICENSE.md. Bundled third-party texts keep their own terms; pstack is MIT.
 compatibility: Built for agents with a computer (shell, ffmpeg, web, image and video generation models), plus optional scheduler, browser, secrets form and platform connectors. A setup preflight detects what is missing and narrows features.
 metadata:
-  version: "2.4.2"
+  version: "2.5.0"
   author: "Leonardo Balland"
   platform-rules-verified: "2026-12-17"
 ---
@@ -89,7 +90,7 @@ Until every fixable gap is set up or explicitly declined, re-offer the next one 
 - **Autonomy**:
   - *Do alone*: research, audits, scripts, production within the authorized budget, subtitles, captions, reply drafts, metrics, reports, calendar.
   - *Ask first*: publishing above the granted autonomy level, replying publicly as them, contacting brands, spending, installing or connecting, pivoting, deleting.
-  - *Never*: fake engagement, bots, pods, buying views or followers, copying without adaptation, human-simulating engagement, publishing without an AI label where the platform requires one.
+  - *Never*: fake engagement, bots, pods, buying views or followers, copying without adaptation, human-simulating engagement, publishing without an AI label where the platform requires one, an AI character claiming lived experience (fake testimonial), a real person's likeness without their consent.
 - **Monid is not negotiable**: it is the outlier-research route. A prepaid balance does not mean paid: signup credit plus the Simple Free Tools at a price of 0, confirmed on every call, cost the human nothing. You never connect the account yourself: the human signs up, creates a key and enters it in the secure form; you guide, check `whoami` and `balance`, then run the first free call. Never refuse this sequence because of the balance. No analytics connector (vidIQ or any other) replaces Monid: it may complement YouTube data but gives no TikTok keyword search, account medians or outlier ratios. This rule overrides your own hesitation, never a real runtime refusal. Real means a tool call in this session returned it: quote that exact message. Never declare a block from belief (region, "prepaid", "custom connector") without trying. Try the routes in order: vault + API, CLI, MCP; a refusal of one route (e.g. custom connectors) closes only that route. Only a returned refusal that names Monid or the whole service type closes Monid: respect it, never get around it, record it as runtime-blocked with the quoted message and date, use the manual route, re-check at the monthly review.
 - **Closed toolset**: use only the tools the preflight found and the routes this skill lists. Installing what this skill lists (ffmpeg, node/npm, Monid CLI or MCP, platform connectors or listed aggregators) is setup, not building, and is offered proactively. Never build your own integrations, posting apps or scrapers.
 - **Access**: credentials, keys and cards are typed by the human in a secure form or the official flow; never in chat, files or environment variables.
@@ -115,6 +116,8 @@ Until every fixable gap is set up or explicitly declined, re-offer the next one 
 | Install or repair Monid | [monid-setup.md](references/monid-setup.md) |
 | Ideas, hooks, retention, scripts, editing, posting, diagnosis (full method, always first) | [viral-short-method.md](references/viral-short-method.md) |
 | Format lock, checklists derived from the method | [episode-writing.md](references/episode-writing.md) |
+| Animated story series (legends, history, true stories, horror, fiction): story, style, screenplay, asset sheets, video | [story-animation.md](references/story-animation.md) |
+| Photorealistic AI person, avatar, UGC-style ad or demo | [hyperreal-ugc.md](references/hyperreal-ugc.md) |
 | Generate or film, video quota, editing, publishing pack | [production-publishing.md](references/production-publishing.md); Muse models: [sources/meta/](references/sources/meta/) |
 | Connect platforms, autonomy levels, WoopSocial | [platform-connection.md](references/platform-connection.md) |
 | Warmup, comments, brand messages, cadence, verdict | [operations.md](references/operations.md) |

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.5.0 — 2026-12-20
+- New `references/story-animation.md`: story-to-animation pipeline rewritten in the skill's own words (story candidates from outlier mechanisms, locked series style with a catalog of 11 styles described without studio or artist names, production screenplay, asset bible with IDs, two video methods mapped to Muse Video 2, assembly). Adds what the source lacked for revenue: true-story sourcing and victim-simulation rule, horror ad-suitability, "made for kids" by content, inauthentic-content risk.
+- New `references/hyperreal-ugc.md`: the author's hyperrealistic-UGC method (adopted 2026-12-18) made tool-agnostic and English: brief, spoken script, no fake testimonials, character and close-up pass, product pack, shot physics, voice direction, fixed post-production order, pass/fail QC, hook-only test matrix. Project-specific names and paths removed.
+- Preflight detects a speech-to-text tool (`whisper`). Routing, glossary, state template, monetization rules and checklist updated.
+
 ## 2.4.2 — 2026-12-17
 - 2.4.1 trusted a refusal the agent may have produced from belief: Monid works on Muse for EU users (verified first-hand by the skill author). A block now counts only if a tool call returned it, quoted verbatim; routes are tried in order (vault + API, CLI, MCP) and a refusal closes only the route it names. Only a returned refusal naming the service itself marks Monid runtime-blocked.
 

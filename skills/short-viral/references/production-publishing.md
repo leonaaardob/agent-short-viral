@@ -10,6 +10,8 @@ Pick from the preflight capabilities, budget, time and what the human accepts to
 | Filmed | Human's phone camera | Face, hands, product, place; no generation available |
 | Screen capture | Screen recording | Games, software, demos, tutorials |
 | Mixed | Both | Filmed shots plus generated inserts |
+| Animated story | Image and video generation, ffmpeg | Narrative series in a fixed animation style: [story-animation.md](story-animation.md) |
+| Hyperreal AI person | Image and video generation, TTS, ffmpeg | UGC-style demos, AI presenter or avatar: [hyperreal-ugc.md](hyperreal-ugc.md) |
 
 Retention mechanics are identical on every route: result-first hook, counters, re-hook, planted twist, final question.
 

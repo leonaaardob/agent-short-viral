@@ -23,7 +23,9 @@ Re-verify on the official page per new series or when this date is >30 days old,
 - A Short is vertical or square, up to 3 minutes, no minimum. A Short over 1 minute with claimed music is blocked and not monetizable.
 - Creator keeps 45% of their Shorts ad-pool share; networks measure RPM at 0.07–0.20 USD per 1,000 views in most niches.
 - From 2027-02-01: entry doubles for new channels (20M Shorts views in 90 days or 8,000 hours). Existing partners stay but must accept the new terms in YouTube Studio by 2027-01-31. The pool pays only months with 10M qualified views over a rolling 90 days.
-- Authentic-content rules exclude mass-produced or repetitive content; an automated channel must vary for real.
+- Inauthentic content (renamed from "repetitious" in July 2025; clarified July 2026 per press coverage, re-verify): no monetization for near-identical template videos, distressing or emotionally manipulative content, or AI personas on sensitive topics (health, finance, legal). An automated channel must vary for real.
+- Advertiser-friendly guidelines: blood, injury or shock as the focus, or in the thumbnail and opening seconds, earns limited or no ad revenue.
+- Harassment policy (since 2024-01-16): content realistically simulating deceased minors or victims of deadly or well-documented violent events describing their death or the violence is removed.
 - Audience setting: mark a video "made for kids" when its content targets children (by content, not by the creator's age); this disables comments and personalized ads and lowers revenue.
 
 **Instagram Reels**
