@@ -9,3 +9,4 @@ Use is limited to people and accounts expressly authorized by the owner, for the
 Bundled third-party texts remain the property of their authors:
 - `references/sources/meta/`: Meta, official texts, unmodified
 - `references/pstack/`: Lauren Tan, MIT license, full text in `references/pstack/LICENSE`
+- `references/cinematic-direction.md`: adapted from cinematic-video-master (Mason Mosen, tianlaiyinge), MIT license, full text in `references/sources/cinematic-video-master/LICENSE`

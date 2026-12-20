@@ -20,7 +20,7 @@ Retention mechanics are identical on every route: result-first hook, counters, r
 - Apply when the route uses Muse Image 2 or Muse Video 2. For any other generator, read its official prompting guide before the first prompt, same logic.
 - Four official Meta texts, unmodified, in [sources/meta/](sources/meta/): [muse-image-2-skill.md](sources/meta/muse-image-2-skill.md), [muse-image-2-model-doc.md](sources/meta/muse-image-2-model-doc.md), [muse-video-2-skill.md](sources/meta/muse-video-2-skill.md), [muse-video-2-model-doc.md](sources/meta/muse-video-2-model-doc.md). Sources: https://dev.meta.ai/docs/skills/image-generation.md, https://dev.meta.ai/docs/muse-image.md, https://dev.meta.ai/docs/skills/muse-video-2-guide.md, https://dev.meta.ai/docs/muse-video.md (published 2026-12-16).
 - Before the first generated episode, install them as agent skills from these copies (with consent, as for any third-party text) or read them in place; verify they are found or readable.
-- Directing craft and the take workflow for every generated shot: [video-shot-direction.md](video-shot-direction.md).
+- Directing craft and the take workflow for every generated shot: [video-shot-direction.md](video-shot-direction.md); artistic judgment and length planning: [cinematic-direction.md](cinematic-direction.md).
 - No image or video prompt goes out without the model's skill read and applied: timed beats; named dialogue, word for word; reference images named by tag; on-screen text spelled out. Video: one request = one clip of 4–30 s, ~10 s is the sweet spot; chain longer sequences by continuation.
 
 ## Video quota budget

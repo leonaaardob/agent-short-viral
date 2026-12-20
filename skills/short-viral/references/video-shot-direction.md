@@ -1,6 +1,6 @@
 # Directing generated shots: image first, prompt for motion, one take at a time
 
-Applies to every generated route (animated story, hyperreal person, UGC ad, cinematic insert). Rewritten from a two-director team's process for a 65-second photorealistic film made in one day with Muse Video 2 (2026-12-20; 70 takes sent, 69 returned, 16 new shots kept; takes returned in 31–49 s). The generator's official skill still governs syntax ([production-publishing.md](production-publishing.md)); this file adds directing craft and the take workflow.
+Applies to every generated route (animated story, hyperreal person, UGC ad, cinematic insert). Rewritten from a two-director team's process for a 65-second photorealistic film made in one day with Muse Video 2 (2026-12-20; 70 takes sent, 69 returned, 16 new shots kept; takes returned in 31–49 s). The generator's official skill still governs syntax ([production-publishing.md](production-publishing.md)); this file adds directing craft and the take workflow. Artistic judgment (performance, light, composition, length) is in [cinematic-direction.md](cinematic-direction.md).
 
 ## Contents
 - Image first

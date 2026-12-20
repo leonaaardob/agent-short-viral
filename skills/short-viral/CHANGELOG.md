@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.10.0 — 2026-12-21
+- New `references/cinematic-direction.md`, adapted in English from cinematic-video-master V3.2 (MIT, credited, license bundled): the director's job (create directly, ask only when it changes the core), length and shot rhythm (keep specified lengths, never pad, multi-shot single generations, one-takes, splitting and trimming), performance from motivation, light and space, faces and materials, composition and motivated camera moves, color and look defaults to avoid, choices by genre, intent-to-prompt, reviewing the result honestly, and no-render planning tests. Reconciled with the skill's gates, quota budget, paying-platform length floor and the phone-UGC look.
+
 ## 2.9.0 — 2026-12-20
 - New `references/video-shot-direction.md`, rewritten from a two-director team's one-day Muse Video 2 photoreal film process: still first, three first-line wordings for what the still is for, 12 prompt parts in order, time and slow-motion math, staging words (screen sides, anatomical hands, counts, force direction), restrained acting, foreground depth, straight comedy, naming the fake result, take workflow (per-take yes when the human directs, fixed settings, pre-send check, job ID never resent, per-take records, frame checks, sound check), failure list. Linked from production, story animation and UGC; UGC take fixing aligned (one problem per revision).
 
