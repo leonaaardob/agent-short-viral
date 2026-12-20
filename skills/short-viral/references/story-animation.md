@@ -75,6 +75,8 @@ Fixed designs stop faces, outfits, places and style from drifting between scenes
 
 ## 5. Video: two methods
 
+Direct every shot per [video-shot-direction.md](video-shot-direction.md): first line saying what the still is for, staging words, foreground depth, take records and frame checks.
+
 Pick by the generator's capabilities and the video quota. Count clips before starting ([production-publishing.md](production-publishing.md)).
 
 **A. References straight to video** (multi-reference model; Muse Video 2 supports it). Fewer generations.

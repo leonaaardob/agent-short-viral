@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.9.0 — 2026-12-20
+- New `references/video-shot-direction.md`, rewritten from a two-director team's one-day Muse Video 2 photoreal film process: still first, three first-line wordings for what the still is for, 12 prompt parts in order, time and slow-motion math, staging words (screen sides, anatomical hands, counts, force direction), restrained acting, foreground depth, straight comedy, naming the fake result, take workflow (per-take yes when the human directs, fixed settings, pre-send check, job ID never resent, per-take records, frame checks, sound check), failure list. Linked from production, story animation and UGC; UGC take fixing aligned (one problem per revision).
+
 ## 2.8.0 — 2026-12-20
 - `hyperreal-ugc.md` section 6c, rewritten from an ad company's Muse Video 2 field tests: what the model does well, the full prompt block order (format with exact cut times, identity-only character sheet, product physics, counts and timed states, locks, avoid), phone look in the prompt, six ad formats (guilty confession, step-by-step demo, stress test, half-clean shot, bad morning with one true downside, friend films you), endings. Section 3: never generate a test or result the real product hasn't been shown to achieve.
 

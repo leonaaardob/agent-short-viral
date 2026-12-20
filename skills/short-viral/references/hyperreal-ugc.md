@@ -70,7 +70,7 @@ Viewers judge a clip in 1–2 seconds, then hunt for flaws (a Berkeley study cit
 - One shot = one action. Hard cuts at a real phone's rhythm (e.g. at 3.7 s and 8.2 s).
 - Write three physics: the light source, weight transfer in the gesture, the behavior of a hand holding the camera.
 - Each time block: one action plus one line. Closing hold line: exact identity and product from the references, stable face, no jitter. End with a ban list (beauty filters, skin smoothing, cinematic effects). Never "4K ultra HD cinematic": it fights realism.
-- Generate in batches, keep the best take. When a take fails, change ONE thing and log what fixed it: the log becomes the prompt library.
+- Generate in batches, keep the best take. When a take fails, fix ONE problem per revision, naming the fake result in the prompt, and log what fixed it: the log becomes the prompt library. Take workflow and checks: [video-shot-direction.md](video-shot-direction.md).
 - Ambient sound only for silent clips. For dialogue: clean voice at generation, room tone added at edit.
 
 ## 6b. Directing realism: framing, emotion, reference, timings
