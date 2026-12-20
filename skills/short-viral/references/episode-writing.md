@@ -36,6 +36,18 @@ Extract the mechanism of an outlier, not its story. Proven pattern: the characte
 - **End on a real question**: a genuine A-or-B choice people actually have an opinion on, and stop the video there. No rhetorical question; don't show the outcome if the question is about the choice.
 - **Voiceover**: one line per scene, short sentences, audience language, tense tone. It says what the image doesn't show, never the opposite.
 
+## Series (condensed from [viral-series-method.md](viral-series-method.md), which wins)
+
+- **Concept that lasts**: a power plus a price that makes the hero regret using it; each rule should spawn questions that are episodes.
+- **Ritual gesture**: a repeated gesture or sound the viewer can finish; replay the start to signal trouble and let them wait.
+- **Hook images**: find an image for each of the first 2 sentences; order the sentences so the first image is the strongest. No world exposition first.
+- **Irony**: let the viewer know what the character denies (counter at 8 s while he says "years ahead").
+- **Plant the next episode**: write episode N+1's first sentence before finishing N; slip its details into N (small line under the big number, a labeled receipt). Non-fiction too: film the "before" detail the later video will need.
+- **Episode opening**: one sentence carrying the only past fact needed plus something new; test on someone who never saw episode 1 ("what key?" good; "where do the 8 minutes come from?" rewrite).
+- **Grid**, one line per episode: first image → question → shot with the answer → detail for the next video.
+- **Characters**: sheet front/profile/three-quarter, then day, night and profile close-up side by side before producing the series; one distinctive marker visible in hard shots.
+- **Voices and sound**: one file per voice, same voices all series, keep unused takes; pick takes by the character's state; emotion tags change meaning; accelerate rhythmic cues (0.84 s → 0.20 s); duck under the key line; near-silence ~10 frames (≈0.32 s) before the biggest hit.
+
 ## Script deliverable
 
 - Timecoded segments: image, voiceover, sound cues (e.g. the same beep reused to signal the twist, stadium sound cut), counter value, on-screen text, plus the element changed from the previous episode.

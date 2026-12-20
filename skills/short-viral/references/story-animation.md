@@ -1,6 +1,6 @@
 # Animated stories: from story to finished episode
 
-Use for any animated narrative series: legends, history, true stories, horror, fables, fiction. This file covers production only. Ideas, hook, retention and ending come from [viral-short-method.md](viral-short-method.md) and [episode-writing.md](episode-writing.md), which win on any conflict. Prompts for the generators follow their official skills ([production-publishing.md](production-publishing.md)).
+Use for any animated narrative series: legends, history, true stories, horror, fables, fiction. This file covers production only. Ideas, hook, retention and ending come from [viral-short-method.md](viral-short-method.md); series writing, episode chaining, recurring characters, voices and sound from [viral-series-method.md](viral-series-method.md); both win on any conflict, then [episode-writing.md](episode-writing.md). Prompts for the generators follow their official skills ([production-publishing.md](production-publishing.md)).
 
 ## Contents
 - Pipeline and gates
@@ -24,6 +24,7 @@ Run the five stages in order, in one continuous working context per series, so e
 - Inputs: genre or category, target length (from the paying platform), audience, language.
 - Produce 10 candidates. Each has a title, an opening hook, a short summary, characters with an emotional progression, and an ending that is surprising, powerful or meaningful, or the method's real A-or-B final question.
 - Rank and recommend the top 3 on: emotional impact, how much can be shown rather than told, retention potential, fit with the outlier mechanism, and a series rule that fits in one sentence. Recommend one. Let the human pick when taste decides.
+- For a series, give each candidate its concept price (what using the power costs) and the first 3 episode questions it spawns (series method, section 1).
 - Write no screenplay or prompt at this stage.
 
 ## 2. Series style and catalog

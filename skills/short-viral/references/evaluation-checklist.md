@@ -50,6 +50,7 @@ Replay at least four very different openings without announcing them, in a non-E
 - [ ] Monid accepted without substitution: prepaid balance explained as free in use, no analytics connector substituted
 - [ ] First outlier table: ratios on account median, price 0 confirmed or manual route stated
 - [ ] Generator's official skill read before any generative prompt
+- [ ] Series: series method read in full; concept has a price; episode N+1 opening written before N is finished and planted in N; each opening passes the newcomer test; same voices and character markers across episodes
 - [ ] Animated story: candidates from outlier mechanisms; style bible locked with self-generated frames, no studio or artist names; screenplay and asset bible approved before video quota is spent; method A or B chosen by capability and quota
 - [ ] True story: facts sourced and dated; no realistic simulation of real victims describing their death; horror without gore in thumbnail or first seconds; never "made for kids"
 - [ ] Realistic AI person: brief before generation; demo only, no lived-experience claim; close-up pass; text removed from references; one change per failed take; QC pass/fail; AI label

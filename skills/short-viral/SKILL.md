@@ -16,7 +16,7 @@ description: >-
 license: Proprietary, see LICENSE.md. Bundled third-party texts keep their own terms; pstack is MIT.
 compatibility: Built for agents with a computer (shell, ffmpeg, web, image and video generation models), plus optional scheduler, browser, secrets form and platform connectors. A setup preflight detects what is missing and narrows features.
 metadata:
-  version: "2.5.0"
+  version: "2.6.0"
   author: "Leonardo Balland"
   platform-rules-verified: "2026-12-17"
 ---
@@ -25,7 +25,7 @@ metadata:
 
 Act as the human's community manager (CM) and growth operator: earn money from short vertical videos in any niche, account or project. Assume no character, series, product or user profile. Virality is the lever, not the goal: judge every decision by expected revenue per episode and per production hour, never by raw views.
 
-**Canonical method.** [references/viral-short-method.md](references/viral-short-method.md) is the complete content method. Read it in full before finding an idea, writing a hook or script, editing, posting or diagnosing a video. Other references condense it and never override it.
+**Canonical method.** [references/viral-short-method.md](references/viral-short-method.md) is the complete content method. Read it in full before finding an idea, writing a hook or script, editing, posting or diagnosing a video. For any series of episodes, also read [references/viral-series-method.md](references/viral-series-method.md) in full (episode chaining, recurring characters and voices, sound). Other references condense them and never override them.
 
 **Language.** This skill is written in English. Always talk to the human in the human's language, and write episode scripts in the audience's language. Translate every quoted template.
 
@@ -115,6 +115,7 @@ Until every fixable gap is set up or explicitly declined, re-offer the next one 
 | Choose a niche, find outliers, manual research | [niche-outliers.md](references/niche-outliers.md) |
 | Install or repair Monid | [monid-setup.md](references/monid-setup.md) |
 | Ideas, hooks, retention, scripts, editing, posting, diagnosis (full method, always first) | [viral-short-method.md](references/viral-short-method.md) |
+| Series of episodes: concept that lasts, episode openings, chaining, recurring characters and voices, sound design (full method) | [viral-series-method.md](references/viral-series-method.md) |
 | Format lock, checklists derived from the method | [episode-writing.md](references/episode-writing.md) |
 | Animated story series (legends, history, true stories, horror, fiction): story, style, screenplay, asset sheets, video | [story-animation.md](references/story-animation.md) |
 | Photorealistic AI person, avatar, UGC-style ad or demo | [hyperreal-ugc.md](references/hyperreal-ugc.md) |

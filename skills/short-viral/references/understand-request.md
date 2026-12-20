@@ -59,6 +59,7 @@ Match by meaning, in any language.
 | repost, recycle my videos | unoriginal or reused content | Transform for real, or don't count on monetization |
 | turn a story into a video, animated story, cartoon, horror story, true story, legend | animated narrative series, style bible, asset bible | Outlier-proven story mechanism, then [story-animation.md](story-animation.md); true stories sourced, horror without gore up front |
 | AI influencer, AI avatar, realistic AI person, UGC, AI ad with a person | hyperrealistic AI character, UGC-style demo | [hyperreal-ugc.md](hyperreal-ugc.md): angle and brief first; demo only, never a fake testimonial; AI label |
+| make a series, episode 2, part 2, a sequel, keep people coming back | serialized format, episode chaining, cold open | [viral-series-method.md](viral-series-method.md): concept with a price, newcomer-proof opening, next episode planted in the current one |
 | I know nothing, it's too complicated | low digital comfort | Manual mode, one action per message; see audience-calibration.md |
 | I only have my phone | phone-only human | Agent does the work on its machine; human receives ready-to-post files and copy blocks |
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.6.0 — 2026-12-20
+- New canonical `references/viral-series-method.md`: complete English rendering of the method author's series article (10-episode animated series case): ritual gesture the viewer finishes, concept with a price, hook images per sentence, irony, center-of-screen test, planting the next episode, newcomer-proof openings, episode grid, character consistency tests and markers, mouth and blink animation, voice files and takes, emotion tags, heartbeat and silence sound design, a ready-to-test series with script and prompt. Author identity and product names removed.
+- Condensed series checklist in `episode-writing.md`; routing, glossary, story-animation and checklist updated.
+
 ## 2.5.0 — 2026-12-20
 - New `references/story-animation.md`: story-to-animation pipeline rewritten in the skill's own words (story candidates from outlier mechanisms, locked series style with a catalog of 11 styles described without studio or artist names, production screenplay, asset bible with IDs, two video methods mapped to Muse Video 2, assembly). Adds what the source lacked for revenue: true-story sourcing and victim-simulation rule, horror ad-suitability, "made for kids" by content, inauthentic-content risk.
 - New `references/hyperreal-ugc.md`: the author's hyperrealistic-UGC method (adopted 2026-12-18) made tool-agnostic and English: brief, spoken script, no fake testimonials, character and close-up pass, product pack, shot physics, voice direction, fixed post-production order, pass/fail QC, hook-only test matrix. Project-specific names and paths removed.
