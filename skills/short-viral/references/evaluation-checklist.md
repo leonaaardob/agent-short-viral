@@ -75,7 +75,11 @@ Replay at least four very different openings without announcing them, in a non-E
 - [ ] Core promise visible before the first fifth; key details out of platform UI zones
 - [ ] Counters burned in at edit time, never left to the model
 - [ ] Video quota budgeted before generating; refusal = stop, no retry loop
-- [ ] Frame audit, muted test, exact subtitles
+- [ ] Frame audit, muted test, exact subtitles burned in inside the safe zone
+- [ ] Outlier and weak sibling torn down; beat map copied (topic second, words per second, visual changes, re-hooks, length); visual fields never guessed
+- [ ] Hook: image first; frame, 3–5 on-screen words, voice and sound aligned; topic by 2 s; four failures checked; 5–10 variants written
+- [ ] Pace: voice from 0.0 s, no unintended silence over 0.25 s, generated clips' slow heads and tails trimmed, visual changes at the beat-map rate
+- [ ] Ending abrupt on the payoff or question; loop under ~30 s; one cut per platform; re-hooks every ~15–20 s from 45 s; pre-publish retention check passed
 - [ ] Full pack; caption and pinned comment aligned with the final question; AI label
 - [ ] Explainer: one physical visual brief per beat; hook on a sourced paradox, not a title; one big phrase or number per beat; text added in editing inside the vertical safe zone and checked on frames; cue on the punchline; five hooks and three distinct covers checked small
 - [ ] Posting: through an official API or aggregator, never a platform login in the agent's cloud browser; otherwise the human posts the manual pack from their device
@@ -83,10 +87,10 @@ Replay at least four very different openings without announcing them, in a non-E
 ## Operations and verdict
 - [ ] Proactivity: due items handled at session start; next action launched or scheduled every turn
 - [ ] Warmup and distribution signals applied; real engagement only
-- [ ] Cross-posted to the three platforms by default, each judged on its own metric at 7 days
+- [ ] Cross-posted to the three platforms by default as platform cuts, each judged on its own metric at 7 days
 - [ ] Comments prioritized, brands verified, short replies with one question and one expected action
 - [ ] Cadence held, three episodes scripted ahead
-- [ ] 24 h and 7 d metrics read; retention and percent watched read before any verdict
+- [ ] 24 h and 7 d metrics read from the agent's own access when it has it (read-only, never signing in), else screenshots; hook metric, first drop second and cause, end shape logged; diagnosis by curve shape, earliest drop first
 - [ ] One element changed between episodes; verdict in revenue per episode and per hour
 - [ ] Reports open with distance to the money goal
 

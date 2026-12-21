@@ -1,11 +1,11 @@
 # Writing an episode: format, hook, retention
 
-Checklist condensed from [viral-short-method.md](viral-short-method.md). Read the method in full first; on any doubt or conflict, the method wins.
+Checklist condensed from [viral-short-method.md](viral-short-method.md). Read the method in full first; on any doubt or conflict, the method wins. Execution and measurement (outlier teardown and beat map, hook alignment and variants, pace, captions, endings, platform cuts, curve diagnosis): [retention-playbook.md](retention-playbook.md).
 
 ## Lock the format first
 
 - **Rule in one sentence.** If the scenario's rule doesn't fit in one sentence, reject the scenario.
-- **Length** from the paying platform and the script ([monetization-rules.md](monetization-rules.md)), never from habit. Split into ~10-second scenes, as many as the length needs.
+- **Length** from the paying platform and the script ([monetization-rules.md](monetization-rules.md)), never from habit. Split into ~10-second generation units, as many as the length needs; a unit is not a shot: inside each, plan visual changes at the beat-map rate ([retention-playbook.md](retention-playbook.md) §6).
 - **Continuity**: same character or presenter across episodes when the series has one: same face, outfit, framing. For a generated character, pass the character sheet as reference on every generation.
 - **One change** between episodes: the script or one named parameter, never two.
 
@@ -29,7 +29,7 @@ Extract the mechanism of an outlier, not its story. Proven pattern: the characte
 - **First-fifth rule**: about a quarter of views stop before the first fifth of the video. Cut at 1/5 of the duration and ask what a leaver has already seen; the core promise must already be on screen.
 - **Counters in the corners**, burned in at edit time at exact values (e.g. days left top-left, budget top-right that drops with every purchase). Never let the video model render numbers.
 - **A visible cost per scene**: the counter drops every scene; viewers can redo the math and feel it won't add up (e.g. "I start a business with €100": deduct domain, hosting, ads as you go; €7 left at 15 s and no client yet).
-- **Mid-point re-hook**: new information, new danger or a direct question around halfway, or the curve drops there.
+- **Mid-point re-hook**: new information, new danger or a direct question around halfway, or the curve drops there. From about 45 s, one every ~15–20 s, each answering the last question and opening the next.
 - **Twist number**: huge, red, centered at the twist. Routine numbers stay small in corners; the one that changes everything must register even in peripheral vision.
 - **Keep key details out of platform UI zones** (right-side buttons, bottom caption area): tension narrows attention, and a detail behind the share button is lost.
 - **Plant the twist early**: visible but not stressed, so viewers recognize it on return. Let them know before the character when possible (e.g. show the dead battery): they watch to see how the character gets out of it.
@@ -50,6 +50,7 @@ Extract the mechanism of an outlier, not its story. Proven pattern: the characte
 
 ## Script deliverable
 
+- The beat map copied from the outlier teardown (topic second, words per second, visual changes, re-hook times, length), and 5–10 hook variants with the chosen one marked.
 - Timecoded segments: image, voiceover, sound cues (e.g. the same beep reused to signal the twist, stadium sound cut), counter value, on-screen text, plus the element changed from the previous episode.
 - Filmed route: add a shot list doable on a phone.
 - Generated route: add prompts written per the model's official skill, with explicit continuity constraints: fixed camera side for repeated actions, identical props described exactly, what must stay hidden until the reveal, where there is no voice. One stray shot showing the twist element early ruins the ending: check it muted before posting.

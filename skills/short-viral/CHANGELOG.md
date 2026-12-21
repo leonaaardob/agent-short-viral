@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.12.0 — 2026-12-21
+- New `references/retention-playbook.md`, built from practitioners' and platforms' own words (Hoyos, Kallaway, Galloway, MrBeast's production guide, dated YouTube, Instagram and TikTok pages): current metric names (engaged views, stayed-to-watch, skip rate) and indicative thresholds; analytics fetched through the agent's own access first (connector, API, or a creator-studio session the human opened, read-only), screenshots otherwise; diagnosis by curve shape; outlier teardown and beat map to copy rhythm, not only ideas; hook image-first, alignment, four failures, 5–10 variants; pace (voice from 0.0 s, silence removal, trimmed clip heads and tails, visual-change rate, words per second, reading level, but/therefore); burned-in captions; abrupt endings, loops, re-hooks every ~15–20 s, one cut per platform; shareability; pre-publish check; post-publish trims.
+- Fixed retention leaks elsewhere: no more 0.4 s voice offset per scene, all unintended silences removed, ~10 s units are not shots, captions burned in, platform cuts, richer metrics table, teardowns and analytics access in the state, checklist lines.
+
 ## 2.11.0 — 2026-12-21
 - New `references/explainer-animation.md`, adapted in English from the director and retention guides of explainer-video (MIT, credited, license bundled): physical-event visual brief, two-second no-text test, type budget, five opening paradoxes with sourced numbers only, idea-to-visual structures, pacing and build in speech order, text added in editing inside the vertical safe zone with a frame check, sound cues and music ducking, covers and thumbnails (five hooks, three distinct ideas, checked small). Their code engine, partner offers and channel-look replication are left out. New Explainer production route and routing row.
 

@@ -29,10 +29,10 @@
 
 ## Judge and iterate
 
-Apply section 5 of [viral-short-method.md](viral-short-method.md) in full; the lines below condense it.
+Apply section 5 of [viral-short-method.md](viral-short-method.md) in full; the lines below condense it. Metric names, thresholds, how to fetch the numbers (your own access first, screenshots otherwise) and diagnosis by curve shape: [retention-playbook.md](retention-playbook.md) §1–3.
 
 
-- Read at 24 h then 7 d, per platform: 3-second retention, average percent watched, comments answering the question, followers gained, real revenue per route (platform payout, affiliate, leads, deals). The final verdict is revenue per episode and per production hour, not views. Compare at equal age: 7 days on each network.
+- Read at 24 h then 7 d, per platform: the hook metric (YouTube stayed-to-watch, Instagram skip rate, the first seconds of the TikTok curve), the second of the first big drop, average percent watched, end shape, comments answering the question, followers gained, real revenue per route (platform payout, affiliate, leads, deals). The final verdict is revenue per episode and per production hour, not views. Compare at equal age: 7 days on each network.
 - Retention per platform: TikTok tells which second people leave; YouTube how many chose to stay and the average percent watched; Instagram is judged on sends per 1,000 accounts reached (50 sends / 5,000 reached = 10 per 1,000; 90 / 30,000 = 3). If Instagram trial Reels are available, use them to test another hook on non-followers.
 - Change one element between two episodes and name it before producing; two changes make the verdict unreadable.
 - People leave before the strong moment → test a version with the result on frame one. Hook holds but mid-video drop → move the re-hook or twist earlier, keep the hook.

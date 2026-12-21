@@ -48,7 +48,7 @@ Fix: *Install* = you install it with consent, then re-run the preflight. *Connec
 | Video generation | AI-generated clips | Runtime | Filmed, screen-capture or image-plus-motion route | "No video generation here: episodes will be filmed or built from images." |
 | Text-to-speech | Generated voiceover | Runtime | Human records the voiceover, or on-screen text only | "You'll record the voiceover; I'll give you the exact lines." |
 | Web search / fetch | Outlier research, rule re-verification | Runtime | Human browses the app and reads numbers out; rules cited with their verification date | "I can't browse: I'll guide you to read the numbers in the app." |
-| Browser automation | Assisted signups, OAuth, dashboards | Runtime | Step-by-step guidance; human clicks | none |
+| Browser automation | Assisted signups, OAuth, dashboards, reading creator-studio analytics in a session the human opened | Runtime | Step-by-step guidance; human clicks | none |
 | Secrets form / vault | Safe API-key entry | Runtime | OAuth connectors or MCP only; never keys in chat | "I can't take keys safely here, so we'll only use sign-in connections." |
 | Persistent files or memory | Project state between sessions | Runtime | End-of-session recap the human pastes back | "Keep this recap and paste it at our next session." |
 | Network to a platform | Research and publishing on it | Runtime | Human-side steps | "I can't reach {platform} from here." |

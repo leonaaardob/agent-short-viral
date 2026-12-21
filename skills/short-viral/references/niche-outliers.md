@@ -31,6 +31,7 @@ Apply section 1 of [viral-short-method.md](viral-short-method.md) in full; the l
 
 - Per candidate video: take the creator's last 10–12 video views, compute the median; ratio = video views ÷ median. A high ratio on a small account beats a big total on a big one.
 - Deliver a dated evidence table: account, followers, video views, account median, ratio, date, link, mechanism in one sentence. No niche proposal without it.
+- Before scripting an episode from an outlier, tear down the outlier and its weak sibling second by second and copy the rhythm, not only the idea: [retention-playbook.md](retention-playbook.md) §4.
 
 ## Without Monid
 

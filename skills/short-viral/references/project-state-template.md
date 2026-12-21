@@ -53,8 +53,14 @@ One place, re-read every session. Write it in the human's language. Never passwo
 |---|---|---|---|---|
 
 ## Metrics and revenue
-| Episode | Views 24 h | Views 7 d | 3-s retention | % watched | Revenue | Production cost |
-|---|---|---|---|---|---|---|
+| Episode | Platform cut, length | Engaged views 24 h / 7 d | Hook metric (stayed % or skip %) | First big drop (s, cause) | Avg watch, % watched | End shape | Sends per 1,000 reached | Element changed | Revenue | Production cost |
+|---|---|---|---|---|---|---|---|---|---|---|
+
+## Outlier teardowns
+- Per outlier and its weak sibling: link, date, length, first frame, words on screen, topic second, words per second, visual changes (first 15 s / total), re-hook times, ending type, comment themes, what carried it.
+
+## Analytics access
+- Per platform: connector or API / creator-studio session the human opened (read-only) / screenshots from the human:
 
 ## Dated reminders
 | Date | What | Done |

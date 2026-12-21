@@ -10,7 +10,7 @@ Agent Skill (agentskills.io format). Turns an agent with a computer and generati
 ## Layout
 - `SKILL.md`: router (role, loop, reframe/sharpen, calibration, hard rules, proactivity, routing table)
 - `scripts/preflight.sh`: read-only machine check, JSON output
-- `references/`: one file per step, loaded on demand, including `viral-short-method.md` and `viral-series-method.md` (canonical content methods), `story-animation.md` (animated story series), `video-shot-direction.md` (directing any generated shot), `cinematic-direction.md` (creative judgment and length planning), `explainer-animation.md` (science, data and map explainers, covers) and `hyperreal-ugc.md` (photorealistic AI characters, UGC-style videos)
+- `references/`: one file per step, loaded on demand, including `viral-short-method.md` and `viral-series-method.md` (canonical content methods), `story-animation.md` (animated story series), `video-shot-direction.md` (directing any generated shot), `cinematic-direction.md` (creative judgment and length planning), `explainer-animation.md` (science, data and map explainers, covers), `retention-playbook.md` (analytics, curve diagnosis, outlier teardown, pace, captions, endings) and `hyperreal-ugc.md` (photorealistic AI characters, UGC-style videos)
 - `references/pstack/`: unmodified sharpen and reframe (MIT)
 - `references/sources/meta/`: unmodified Meta model docs
 
