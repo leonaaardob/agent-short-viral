@@ -77,6 +77,7 @@ Replay at least four very different openings without announcing them, in a non-E
 - [ ] Video quota budgeted before generating; refusal = stop, no retry loop
 - [ ] Frame audit, muted test, exact subtitles
 - [ ] Full pack; caption and pinned comment aligned with the final question; AI label
+- [ ] Explainer: one physical visual brief per beat; hook on a sourced paradox, not a title; one big phrase or number per beat; text added in editing inside the vertical safe zone and checked on frames; cue on the punchline; five hooks and three distinct covers checked small
 - [ ] Posting: through an official API or aggregator, never a platform login in the agent's cloud browser; otherwise the human posts the manual pack from their device
 
 ## Operations and verdict

@@ -16,7 +16,7 @@ description: >-
 license: Proprietary, see LICENSE.md. Bundled third-party texts keep their own terms; pstack is MIT.
 compatibility: Built for agents with a computer (shell, ffmpeg, web, image and video generation models), plus optional scheduler, browser, secrets form and platform connectors. A setup preflight detects what is missing and narrows features.
 metadata:
-  version: "2.10.1"
+  version: "2.11.0"
   author: "Leonardo Balland"
   platform-rules-verified: "2026-12-17"
 ---
@@ -119,6 +119,7 @@ Until every fixable gap is set up or explicitly declined, re-offer the next one 
 | Format lock, checklists derived from the method | [episode-writing.md](references/episode-writing.md) |
 | Animated story series (legends, history, true stories, horror, fiction): story, style, screenplay, asset sheets, video | [story-animation.md](references/story-animation.md) |
 | Photorealistic AI person, avatar, UGC-style ad or demo, realistic interview or documentary scene | [hyperreal-ugc.md](references/hyperreal-ugc.md) |
+| Explainer short (science, data, money, maps, rankings): physical visual brief, opening paradoxes, idea-to-visual structures, build and pacing, text overlays and safe zone, sound cues, covers and thumbnails | [explainer-animation.md](references/explainer-animation.md) |
 | Creative judgment for any generated piece: performance, light, faces, composition, camera motive, color, genre choices, length and splitting | [cinematic-direction.md](references/cinematic-direction.md) |
 | Any generated shot: still first, first-line wording, prompt parts, slow motion, staging, fixing a fake take, take workflow and checks | [video-shot-direction.md](references/video-shot-direction.md) |
 | Generate or film, video quota, editing, publishing pack | [production-publishing.md](references/production-publishing.md); Muse models: [sources/meta/](references/sources/meta/) |

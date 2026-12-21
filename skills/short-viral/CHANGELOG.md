@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.11.0 — 2026-12-21
+- New `references/explainer-animation.md`, adapted in English from the director and retention guides of explainer-video (MIT, credited, license bundled): physical-event visual brief, two-second no-text test, type budget, five opening paradoxes with sourced numbers only, idea-to-visual structures, pacing and build in speech order, text added in editing inside the vertical safe zone with a frame check, sound cues and music ducking, covers and thumbnails (five hooks, three distinct ideas, checked small). Their code engine, partner offers and channel-look replication are left out. New Explainer production route and routing row.
+
 ## 2.10.1 — 2026-12-21
 - `platform-connection.md`: new guardrail on where the login happens. Publish through official APIs or aggregators, never by logging into a platform in the agent's cloud browser (data-center IP, risk controls); otherwise the human posts from their device. Unofficial credential-based bridges never touch the main account.
 - `production-publishing.md`: read the runtime's usage meter before a batch when it exposes one, without treating it as proof a clip will pass.

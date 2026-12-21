@@ -12,6 +12,7 @@ Pick from the preflight capabilities, budget, time and what the human accepts to
 | Mixed | Both | Filmed shots plus generated inserts |
 | Animated story | Image and video generation, ffmpeg | Narrative series in a fixed animation style: [story-animation.md](story-animation.md) |
 | Hyperreal AI person | Image and video generation, TTS, ffmpeg | UGC-style demos, AI presenter or avatar: [hyperreal-ugc.md](hyperreal-ugc.md) |
+| Explainer | Image and/or video generation, TTS, ffmpeg with text overlays | Science, data, money, maps, how things work: [explainer-animation.md](explainer-animation.md) |
 
 Retention mechanics are identical on every route: result-first hook, counters, re-hook, planted twist, final question.
 
