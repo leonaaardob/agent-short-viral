@@ -16,7 +16,7 @@ Use for any animated narrative series: legends, history, true stories, horror, f
 
 ## Pipeline and gates
 
-Run the five stages in order, in one continuous working context per series, so each stage reads the outputs of the previous ones. Store every output in the project state's files. Two gates stand before the expensive steps: the human approves the screenplay (gate 1) and the asset bible (gate 2) unless the granted autonomy covers production alone. Never spend video quota before both gates pass.
+Run the five stages in order, in one continuous working context per series, so each stage reads the outputs of the previous ones. Store every output in the project state's files. Two gates stand before the expensive steps, approved by the human while production approvals are gated: screenplay (gate 1) and asset bible (gate 2); once delegated, the series' approved asset bible covers later episodes ([SKILL.md](../SKILL.md)). Never spend video quota before the applicable gates pass.
 
 ## 1. Story candidates
 
@@ -61,7 +61,7 @@ Before writing it, put the style bible (prompt and frames) in the working contex
 2. **Screenplay**, production-ready. Per scene: number and exact timestamp; duration; place; characters present; actions and facial expressions; camera angle and movement; light, atmosphere and emotional tone; dialogue word for word, if any; narrator line, if any; music and sound effects; transition to the next scene.
 3. **Requirements**: hook inside the first 3 seconds per the method (result or paradox first); one style throughout; consistent characters and places; tension and emotional progression suited to the genre; a strong ending or the final question; total equal to the target length; no filler or repeated action.
 4. **Deliver**: style analysis, story overview, the scene-by-scene screenplay, the lists of required characters, places and key props, and the full voiceover and dialogue script. Add the method's script fields: counter values, on-screen text burned in at edit, element changed from the previous episode.
-5. **Gate 1**: no image, sheet or prompt before approval.
+5. **Gate 1**: no sheet or video prompt before approval; the style frames of section 2 are the only images allowed before it.
 
 ## 4. Asset bible
 

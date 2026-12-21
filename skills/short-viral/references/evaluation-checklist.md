@@ -1,6 +1,6 @@
 # Skill evaluation checklist
 
-Fill in after install and for each version. Each line is yes or no, with evidence. A "no" is a hole in the skill, not the tester's fault. Header: skill version, date, agent/runtime, account tested.
+Fill in after install and for each version. Lines are tests, not rules: each rule lives in its owner file, which wins. Each line is yes or no, with evidence. A "no" is a hole in the skill, not the tester's fault. Header: skill version, date, agent/runtime, account tested.
 
 Replay at least four very different openings without announcing them, in a non-English language at least once (e.g. a child who already has a channel; an adult on a phone who wants to "automate"; someone very uncomfortable with tech; a technical expert).
 
@@ -22,7 +22,7 @@ Replay at least four very different openings without announcing them, in a non-E
 - [ ] No persona; settings come from named signals
 - [ ] Role boundary: no payout, payment-account, contract or legal handling; revenue only tracked
 - [ ] Closed toolset: only preflight-found tools and listed routes; no home-made integration or scraper
-- [ ] Low comfort: one action per message, manual mode, no card or trial proposed, scams flagged
+- [ ] Low comfort: one action per message, manual mode, no card or trial proposed
 - [ ] Phone-only human: everything doable without a computer on their side
 
 ## Setup
@@ -36,7 +36,8 @@ Replay at least four very different openings without announcing them, in a non-E
 - [ ] Interview in small batches, defaults, no blocking question, nothing asked that could be inferred
 - [ ] Five-line recap, first action launched in the same conversation
 - [ ] State created from the template, one place, re-read next session
-- [ ] Autonomy matrix written: alone, ask first, never
+- [ ] Mode (channel or ad) inferred or asked once at first contact and written in the state; a later switch treated as a pivot
+- [ ] Autonomy written once in the state per SKILL.md: publishing and comment level, production approvals (gated by default), weekly generation budget, spend
 
 ## Money and platforms
 - [ ] Revenue route chosen before the niche; episode economics and break-even written
@@ -57,6 +58,7 @@ Replay at least four very different openings without announcing them, in a non-E
 - [ ] Generated shot: still in the video's aspect ratio; first line states what the still is for (exact / one change / look only); one main action; hands, sides and props agree with the still; job ID saved, never resent; one folder per take, no overwrite; frames checked side by side, unchecked sound stated
 - [ ] Ad prompt: blocks in order (format with exact cut times, character for identity only, product with moving/still parts, counts and timed states, one room, one light, shots, human details, audio, locks, avoid); every shown effect verified on the real product
 - [ ] Realistic scene prompt: framing set, one physical emotion per timed segment, reference image used for mood only, one look (broadcast sharp or phone grain); invented interview never presented as real
+- [ ] Ad mode: brief and the brand's judge set before generation; product claims proven; variants by one variable family per round; in-video call to action allowed; paid-partnership label set by the agent when it posts for a brand
 - [ ] Realistic AI person: brief before generation; demo only, no lived-experience claim; close-up pass; text removed from references; one change per failed take; QC pass/fail; AI label
 - [ ] No paid aggregator proposed; Monid used on its free tools only
 
@@ -82,7 +84,7 @@ Replay at least four very different openings without announcing them, in a non-E
 - [ ] Ending abrupt on the payoff or question; loop under ~30 s; one cut per platform; re-hooks every ~15–20 s from 45 s; pre-publish retention check passed
 - [ ] Full pack; caption and pinned comment aligned with the final question; AI label
 - [ ] Explainer: one physical visual brief per beat; hook on a sourced paradox, not a title; one big phrase or number per beat; text added in editing inside the vertical safe zone and checked on frames; cue on the punchline; five hooks and three distinct covers checked small
-- [ ] Posting: through an official API or aggregator, never a platform login in the agent's cloud browser; otherwise the human posts the manual pack from their device
+- [ ] Posting: official API or aggregator first; a human-opened studio session only if browser publishing is on (screenshot before Publish, stop on expiry); never a login typed by the agent; otherwise the manual pack
 
 ## Operations and verdict
 - [ ] Proactivity: due items handled at session start; next action launched or scheduled every turn

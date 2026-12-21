@@ -48,7 +48,7 @@ Fix: *Install* = you install it with consent, then re-run the preflight. *Connec
 | Video generation | AI-generated clips | Runtime | Filmed, screen-capture or image-plus-motion route | "No video generation here: episodes will be filmed or built from images." |
 | Text-to-speech | Generated voiceover | Runtime | Human records the voiceover, or on-screen text only | "You'll record the voiceover; I'll give you the exact lines." |
 | Web search / fetch | Outlier research, rule re-verification | Runtime | Human browses the app and reads numbers out; rules cited with their verification date | "I can't browse: I'll guide you to read the numbers in the app." |
-| Browser automation | Assisted signups, OAuth, dashboards, reading creator-studio analytics in a session the human opened | Runtime | Step-by-step guidance; human clicks | none |
+| Browser automation | Assisted signups, OAuth, dashboards, reading analytics and, if turned on, publishing in a studio session the human opened | Runtime | Step-by-step guidance; human clicks | none |
 | Secrets form / vault | Safe API-key entry | Runtime | OAuth connectors or MCP only; never keys in chat | "I can't take keys safely here, so we'll only use sign-in connections." |
 | Persistent files or memory | Project state between sessions | Runtime | End-of-session recap the human pastes back | "Keep this recap and paste it at our next session." |
 | Network to a platform | Research and publishing on it | Runtime | Human-side steps | "I can't reach {platform} from here." |
@@ -57,11 +57,12 @@ Fix: *Install* = you install it with consent, then re-run the preflight. *Connec
 
 Ask in the order the current work needs, 2–3 questions per batch (one for low-comfort humans). Give a default with each and proceed on it if unanswered. If the human answers sideways, take the info, record it, continue. Never ask what you can see or infer.
 
+0. **Mode**: channel or ad, inferred, asked only when both fit; ad: whose product, where ads run, the brand's measure.
 1. **Money goal**: how much, by when, which route (platform payout, affiliate, product, leads, sponsorship). Default: the route reachable for their account, country and current audience; platform payout is a default only if reachable.
 2. **Accounts and platforms**: existing accounts, handles, followers, account age, country of residence, manual or connected posting. Default: the platform where they already have an audience. With no audience: TikTok if they meet Creator Rewards eligibility and aim for that payout; else YouTube Shorts; Instagram when the route is brands, affiliate or own offer.
 3. **Niche and assets**: topics they can sustain for a year, skills, product, existing universe or characters, what they accept to show (face, voice, hands, screen, nothing), audience language and country. Default: what they already know or can show, in their language.
 4. **Means**: the human's device, daily time, monthly budget, banned topics, tone. Defaults: 15 min/day, zero budget beyond free tools and the generation already available in the runtime.
-5. **Autonomy**: what you may publish, reply and spend without asking. Default: prepare everything, publish and spend nothing without a green light. Levels in [platform-connection.md](platform-connection.md).
+5. **Autonomy** ([SKILL.md](../SKILL.md)): publishing level, production approvals, weekly generation budget, spend. Default: level 0, gated, free generation only, no spend without a green light.
 
 ## Project state rules
 

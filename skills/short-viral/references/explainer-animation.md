@@ -11,7 +11,7 @@ Use for any short that explains: why planes fly, where money goes, how a scam wo
 - **Light is a choice per beat**: alternate bright daylight, sky, long afternoon shadows, sunset water, a spotlit model. Not every explainer in dark blue neon. Light follows [cinematic-direction.md](cinematic-direction.md).
 - **Type budget**: one big phrase or number and at most one short supporting line per beat. No small labels, fake system tags or boxed subtitles unless the scene is a terminal or a broadcast screen.
 - **Own look**: never copy a named channel's visual identity. Build the series' own style bible ([story-animation.md](story-animation.md)) and vary scenes for real; near-identical template videos lose monetization ([monetization-rules.md](monetization-rules.md)).
-- **Approval**: the human approves the style frames once per series, before the first video clip is spent. After that, episodes follow the autonomy level in the state; the screenplay gate applies only to narrative stories ([story-animation.md](story-animation.md)).
+- **Approval**: production approvals follow [SKILL.md](../SKILL.md), Autonomy: the style frames count as the series bible and are approved before the first video clip is spent; explainers have no screenplay gate, so after that approval episodes follow the state's setting.
 
 ## Opening hooks (first 3 s)
 
@@ -40,7 +40,7 @@ Only real, sourced numbers. Date them and keep the source in the state; a made-u
 
 ## Pacing and build
 
-- Change the focal state or framing every 3.5–5 s.
+- Change the focal state or framing every 3.5–5 s (explainer default; the outlier teardown's rate wins when there is one, [retention-playbook.md](retention-playbook.md) §4).
 - Build in the order the voice speaks: the frame or grid first (about 0.3 s), then the main line, route or structure (to about 1.6 s), then the highlight exactly on the punchline word (to about 2.4 s) with one sound cue, then hold 0.8–1.2 s so the eye takes it in. Never everything at once.
 - The camera moves only to reveal scale or change the viewer's relation to the object; otherwise hold.
 - Time scenes to the voiceover: generate or record the voice first, get word timings (whisper when the preflight found it, otherwise the SRT built for the pack), and cut picture to them.

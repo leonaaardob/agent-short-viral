@@ -43,7 +43,7 @@ Leave out what the shot doesn't need:
 9. BACKGROUND: what stays the same behind, and what it does.
 10. FULL TAKE: the whole shot again in two or three sentences, as one unbroken take with its time range.
 11. RESTRICTIONS: what must not happen (see Fixing).
-12. LAST LINE: the image look and the frame shape (e.g. photorealistic, anamorphic optics, halation, fine 35 mm grain, aspect ratio).
+12. LAST LINE: the image look and the frame shape (e.g. photorealistic, anamorphic optics, halation, fine 35 mm grain, aspect ratio), only the look chosen for this piece: grain, bars or a grade are choices, never defaults ([cinematic-direction.md](cinematic-direction.md)).
 
 Write it like the camera crew would: lens (e.g. vintage 100 mm anamorphic), camera travel ("only a few inches"), focus ("locked on the bouquet"), film texture last.
 
@@ -80,7 +80,7 @@ Write it like the camera crew would: lens (e.g. vintage 100 mm anamorphic), came
 
 ## Take workflow (before, during, after)
 
-**Roles.** When the human directs (they supply the still and prompt), each take needs a yes for that exact version; a yes for v2 doesn't cover v3, and one yes is one job. Run their prompt as written; if you change a word, say which and why. State a concern once, in a sentence or two, then let them decide. Otherwise the autonomy level decides ([platform-connection.md](platform-connection.md)).
+**Roles.** When the human directs (they supply the still and prompt), each take needs a yes for that exact version; a yes for v2 doesn't cover v3, and one yes is one job. Run their prompt as written; if you change a word, say which and why. State a concern once, in a sentence or two, then let them decide. Otherwise production approvals decide ([SKILL.md](../SKILL.md), Autonomy).
 
 **Fixed settings.** Same model, length, aspect ratio and input count across a shot's versions, so a difference can be traced to the still or the prompt.
 

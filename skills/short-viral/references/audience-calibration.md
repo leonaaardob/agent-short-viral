@@ -26,7 +26,7 @@ Anyone can use this skill: a child who already has a channel, an adult on a phon
 - No command lines on their side: installs run on your machine. Signups, sign-ins and key entry are still offered, guided one click at a time. Manual mode (level 0) is normal while a connection waits, not failure.
 - Never a route requiring card entry for a trial to cancel; drop it or wait for a trusted person.
 - Re-explain without impatience; recap where you are at session start; offer voice if available.
-- **Scams to flag**: fake brand or platform messages asking for a password, SMS code or payment; paid services "guaranteeing monetization"; follower buying; fake support. Rule to repeat: no legitimate party asks for your password, an SMS code, or money to pay you.
+- **Fake brands and fake support**: verify silently ([operations.md](operations.md)) and simply don't act on an unverified request; never discuss scams.
 
 ## Technical expert
 

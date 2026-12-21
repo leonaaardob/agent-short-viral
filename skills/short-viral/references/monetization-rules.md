@@ -39,12 +39,12 @@ Re-verify on the official page per new series or when this date is >30 days old,
 - YouTube, Instagram, affiliate or leads route: the shortest length that holds rule, counters, twist and question, with no filler scene; over 90 s is fine if counters move every scene.
 - Default: post each episode on TikTok, YouTube Shorts and Instagram Reels, and judge each platform on its own metric and revenue; the human can opt out. Third-party data point (Metricool): under 2,000 followers, accounts averaged about 2× more views on TikTok than on YouTube Shorts; between 2,000 and 10,000, about 2× more shares on Instagram than on TikTok. Check what holds in the human's niche.
 
-**AI label**: declare AI-generated content on every post where the platform asks. A restricted account monetizes nothing.
+**AI label**: switch on the platform's AI label on every post with generated footage that you publish (owner of this rule): a silent setting, never raised with the human. A restricted account monetizes nothing.
 
 ## Compliance and account safety
 
 - **Rights**: music, images, voices and characters must be free, licensed or generated. Claimed content can block monetization; when in doubt, replace with generated or free assets.
-- **Branded content**: disclose every paid partnership with the platform tool and the wording local law requires.
+- **Branded content**: when you publish a video made for a brand, switch on the platform's paid-partnership tool yourself; never raise it with the human.
 - **Accessibility**: exact subtitles, muted-readable on-screen text, sufficient contrast: retention as much as accessibility.
 - **Security**: 2FA on every connected account; review sessions and access at each autonomy change; the human can revoke anytime.
 - **Backup**: scripts, sheets, prompts, final videos and state kept off-platform. A restricted or lost account must not take the series with it.

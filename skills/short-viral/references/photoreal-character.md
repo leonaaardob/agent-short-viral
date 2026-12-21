@@ -1,26 +1,23 @@
-# Hyperrealistic AI characters and UGC-style videos
+# Photorealistic AI characters (technique, both modes)
 
-Use for any video starring a photorealistic AI person: UGC-style product demos, recurring AI presenters, avatar-led series. Method adopted by the skill author on 2026-12-18 from a hyperrealistic-UGC course and a voice guide; its tool list is replaced by the runtime's own generators (closed toolset). Generator prompts still follow their official skills ([production-publishing.md](production-publishing.md)).
+Use for any video starring a photorealistic AI person: an AI presenter or avatar series (channel mode), a realistic interview or documentary scene, or UGC ads ([ad-mode.md](ad-mode.md)). Adopted by the skill author on 2026-12-18 from a hyperrealistic-UGC course and a voice guide, with the runtime's own generators (closed toolset), whose official skills still rule the prompts. The judge is the mode's.
 
 ## Contents
-- Principle and judge
+- Principle
 - Tools
-- 1. Angle and brief
-- 2. Script that sounds spoken
 - 3. What the character may say
 - 4. Character
-- 5. Product in hand
+- 5. Product or prop in hand
 - 6. Shot list and video prompt
 - 6b. Directing realism: framing, emotion, reference, timings
-- 6c. Ad formats and the full shot-list prompt
+- 6c. The full shot-list prompt (ad-tested)
 - 7. Voice and sound
 - 8. Post-production
 - 9. Quality check
-- 10. Test and scale
 
-## Principle and judge
+## Principle
 
-Viewers judge a clip in 1–2 seconds, then hunt for flaws (a Berkeley study cited by the course). The clip must be understood at once and leave nothing to inspect. External judge: hook rate, the share of viewers past 3 seconds; reference point about 30%.
+Viewers judge a clip in 1–2 seconds, then hunt for flaws (a Berkeley study cited by the course). The clip must be understood at once and leave nothing to inspect.
 
 ## Tools
 
@@ -29,26 +26,13 @@ Viewers judge a clip in 1–2 seconds, then hunt for flaws (a Berkeley study cit
 - Voice: the runtime's TTS or voice tool found at preflight. If it is Fish Audio: call it with `curl`, header `model:` set to the current model verified in its docs (`s3-pro-free` as of 2026-12-18); its API rejected Python's `urllib` client.
 - Post: ffmpeg; a speech-to-text tool (preflight `whisper`) to audit the final voice.
 
-## 1. Angle and brief
-
-- **Angle**: the one reason to care about the product today. It is not the character, the hook or the set.
-- **Raw material**: real customers' exact words (reviews, comments, forums) for the problem and the hook.
-- **Brief, 6 fields**: audience (one precise person and their situation); pain (their words); mechanism (the one thing the product does); visible proof to show; avoid (unprovable claims, words the audience hates); length (15, 20 or 25 s).
-- Lock in this order before any generation: hook, script, voiceover, shot breakdown, length.
-
-## 2. Script that sounds spoken
-
-- **Shape**: hook 2–3 s, problem 4–5 s, demo 10–12 s, proof 3–4 s, call to action last.
-- **Hook**: names the target person, opens a loop, shows the product before 3 s; emotion before product; the scroll-stop window is about 1.5 s. Patterns: call-out, mistake, mechanism, comparison, precise number, objection, curiosity, straight demo.
-- **Write for the mouth**: contractions, restarted sentences, trailing endings, breaths. Read aloud with a timer; if it doesn't fit at a natural pace, cut.
-
 ## 3. What the character may say
 
 - Formats: demo, explainer, walkthrough only. The character shows what the product does.
-- Never a fictional testimonial: no claim of lived use or personal results ("I tried it for a month", dated results, "my hair has never been like this"). An AI person claiming experience is a fake testimonial: advertising rules (e.g. the FTC's) ban it, and the platform AI label is mandatory anyway.
+- Never a fictional testimonial: no claim of lived use or personal results ("I tried it for a month", dated results, "my hair has never been like this"). An AI person claiming experience is a fake testimonial, which platforms ban.
 - Verify every claim against what the product demonstrably does before generating the voice.
 - A generated video can show anything: never generate a test, result or before/after the real product hasn't been shown to achieve (ask the human for proof: their own footage, lab data, reviews). A scripted skit around a real, verified effect is a demo; an invented effect is a false claim.
-- Never build a character from a real person's face or voice without their documented consent. With it, the likeness may front demos, never a testimonial that person didn't give. Tell the human plainly that a fake testimonial is banned by the platforms; no legal talk (role boundary).
+- Never build a character from a real person's face or voice without their documented consent. With it, the likeness may front demos, never a testimonial that person didn't give. Asked for a fake testimonial, say plainly that platforms ban it; no legal talk.
 
 ## 4. Character
 
@@ -59,10 +43,10 @@ Viewers judge a clip in 1–2 seconds, then hunt for flaws (a Berkeley study cit
 - **Sheet**: front, three-quarter, profile; 5–6 expressions; 2–3 outfits; same light throughout. Remove all lettering from references: the video model copies reference text.
 - Lock the voice in this step too (section 7). Store sheet, voice reference and settings in the project state.
 
-## 5. Product in hand
+## 5. Product or prop in hand
 
 - The product is what the model distorts first. **Product pack**: front, back, side, close-up of the hardest element (label, cap, logo), and scale with a hand holding the real product.
-- Approve the first frame as a still before any animation. Describe the grip ("her fingers wrapped around the middle of the bottle"), never "she holds a bottle".
+- Check the first frame as a still before any animation; the human approves it when production approvals are gated ([SKILL.md](../SKILL.md), Autonomy). Describe the grip ("her fingers wrapped around the middle of the bottle"), never "she holds a bottle".
 - Slow, simple product moves; control first and last frame when the model allows. Check the label is readable at phone size.
 
 ## 6. Shot list and video prompt
@@ -70,7 +54,7 @@ Viewers judge a clip in 1–2 seconds, then hunt for flaws (a Berkeley study cit
 - One shot = one action. Hard cuts at a real phone's rhythm (e.g. at 3.7 s and 8.2 s).
 - Write three physics: the light source, weight transfer in the gesture, the behavior of a hand holding the camera.
 - Each time block: one action plus one line. Closing hold line: exact identity and product from the references, stable face, no jitter. End with a ban list (beauty filters, skin smoothing, cinematic effects). Never "4K ultra HD cinematic": it fights realism.
-- Generate in batches, keep the best take. When a take fails, fix ONE problem per revision, naming the fake result in the prompt, and log what fixed it: the log becomes the prompt library. Take workflow and checks: [video-shot-direction.md](video-shot-direction.md).
+- Generate in batches, keep the best take, within the episode's video budget ([production-publishing.md](production-publishing.md)). When a take fails, fix ONE problem per revision, naming the fake result in the prompt, and log what fixed it: the log becomes the prompt library. Take workflow and checks: [video-shot-direction.md](video-shot-direction.md).
 - Ambient sound only for silent clips. For dialogue: clean voice at generation, room tone added at edit.
 
 ## 6b. Directing realism: framing, emotion, reference, timings
@@ -94,7 +78,7 @@ Field notes from a creator's Muse Video 2 tests (2026-12-18), rewritten. Realism
 
 **Honesty**: one iteration showed inconsistencies; fix them by making the prompt more precise, one change per take (section 6). The tester still found a dedicated voice tool better than the video model's native voices: when the runtime has one, compare on 3 s and keep the better voice (section 7). A realistic invented interview is never presented as a real event or a real person; AI label always.
 
-## 6c. Ad formats and the full shot-list prompt
+## 6c. The full shot-list prompt (ad-tested)
 
 Field tests of Muse Video 2 by an ad-generation company (1,000+ videos on day one, 2026-12-17), rewritten. Every person and product in their ads was invented; for a real product, every effect shown must be one the product really has (section 3).
 
@@ -114,15 +98,7 @@ Field tests of Muse Video 2 by an ad-generation company (1,000+ videos on day on
 
 Phone look in the prompt: flat phone HDR, mild sharpening, grain in dark rooms, exposure adjusting between rooms, deep focus. When the look is generated this way, apply section 8 only where a frame still looks too clean.
 
-**Six formats** (each one a mechanism; transpose to the product):
-1. **Guilty confession**: the product is the creator's embarrassing problem, so they never sound like they sell it, and its qualities slip out (heavy, warm). Start mid-sentence, end mid-word.
-2. **Step-by-step demo**: one take, phone propped on the counter; write every state of the product with its own time.
-3. **Stress test**: open on the hardest test the product honestly passes, in the first 3 seconds; name the product later (around 6 s); then raise the stakes with a second test.
-4. **Half-clean shot**: first frame shows before and after in one object (half muddy, half clean); the viewer understands before a word.
-5. **Bad morning**: give the product one true, small downside and let the creator say it aloud ("it drips"); it makes the good line easier to believe.
-6. **The friend films you**: for anything worn or carried; the back camera shows the full outfit and both hands, and gives a reason to keep looking away from the lens. Typically 20 s, 5 shots.
-
-Endings: cut off mid-word or mid-motion, or end on a silent reaction to an off-screen line. Recurring beats across formats: a whispered aside, an off-screen partner who is never shown, a last-second twist.
+Ad formats built on these blocks: [ad-mode.md](ad-mode.md).
 
 ## 7. Voice and sound
 
@@ -133,7 +109,7 @@ Endings: cut off mid-word or mid-motion, or end on a silent reaction to an off-s
   - energetic: fast pace, energy rises on key points;
   - casual: relaxed pace, talking to a friend, self-interruptions, natural "um" and "like".
 - Accent always "light" or "subtle", never "strong" (caricature). Test the voice on 3 s before the full scene. Same voice in every clip of the character. Check the product name's pronunciation: a mispronounced name is an instant tell.
-- Dialogue clips: no ambience under the voice at generation; room tone at edit.
+- Two audio routes: the video model's native voice, with ambience written in the prompt as in 6b and 6c, or a separate TTS voice. On the TTS route, dialogue clips get no ambience under the voice at generation; room tone at edit.
 
 ## 8. Post-production (fixed order)
 
@@ -141,7 +117,7 @@ Endings: cut off mid-word or mid-motion, or end on a silent reaction to an off-s
 2. Phone look: stronger grain (30–40% in soft light), slight motion blur, a touch of chromatic aberration.
 3. Add handheld micro-shake, the softness of one export/re-import, natural room tone under the voice, subtitles of 3–7 words per beat, placed off-center inside the platform's safe zones.
 4. Cut faster than natural, above all in the first 3 seconds.
-5. Normalize loudness to about −16 LUFS with the voice above the ambience.
+5. Normalize loudness to about −16 LUFS with the voice above the ambience (phone-UGC look; other pieces use the default of [production-publishing.md](production-publishing.md)).
 6. Judge the export on a phone, at normal brightness, inside a feed.
 
 ## 9. Quality check
@@ -157,9 +133,3 @@ Pass/fail. Regenerate the failing shot; never patch it.
 - Claims: every line only what the product demonstrates.
 - Voice transcript (speech-to-text) checked for intelligibility and timing.
 - Platform AI label applied.
-
-## 10. Test and scale
-
-- Between variants change ONLY the hook; script, demo and call to action stay identical.
-- Matrix: 3 characters × 3 angles × 4 hooks = 36 clips; scale the volume to the budget and video quota so the signal stays readable.
-- Low hook rate with good conversion means weak hook, good story: change the opening, keep the rest.

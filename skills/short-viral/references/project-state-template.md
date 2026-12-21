@@ -2,6 +2,9 @@
 
 One place, re-read every session. Write it in the human's language. Never passwords, keys or card numbers.
 
+## Mode
+- Channel / ad; date; if ad: whose product, where ads run, the brand's measure:
+
 ## Goal
 - Money goal / deadline:
 - Revenue route: platform payout / affiliate / product / leads / sponsorship
@@ -21,8 +24,7 @@ One place, re-read every session. Write it in the human's language. Never passwo
 - Outlier research: Monid / manual
 - Known video quota and reset:
 - Pending setups (next first):
-- Declined setups (date, re-offer at monthly review):
-- Runtime-blocked setups (exact reason, date, re-check at monthly review):
+- Declined (date) or runtime-blocked (quoted reason, date) setups, revisited at the monthly review:
 - Limited features announced to the human (unfixable only):
 
 ## Human glossary
@@ -34,7 +36,7 @@ One place, re-read every session. Write it in the human's language. Never passwo
 |---|---|---|---|---|---|---|---|
 
 ## Niche and format
-- Niche; rule in one sentence; counter:
+- Niche; rule in one sentence; counter or progression:
 - Target length and paying platform:
 - Production route: generated / filmed / screen / mixed
 - Character and assets; banned topics; tone:
@@ -44,23 +46,24 @@ One place, re-read every session. Write it in the human's language. Never passwo
 - Sources (true stories): fact → dated source:
 - Prompt log: failed take → the one change that fixed it:
 
-## Autonomy
-- Do alone / ask first / never:
-- Dated autonomy changes:
+## Autonomy (definition: SKILL.md)
+- Publishing level: per account (Accounts); browser publishing: off (default) / on, date:
+- Production approvals: gated (default) / delegated; weekly clip budget; authorized spend:
+- Exceptions; dated changes:
 
 ## Calendar and episodes
 | Episode | Title | Status | Live link | Element changed |
 |---|---|---|---|---|
 
 ## Metrics and revenue
-| Episode | Platform cut, length | Engaged views 24 h / 7 d | Hook metric (stayed % or skip %) | First big drop (s, cause) | Avg watch, % watched | End shape | Sends per 1,000 reached | Element changed | Revenue | Production cost |
+| Episode | Cut, length | Engaged views 24 h / 7 d | Hook metric | First drop (s, cause) | Avg watch, % | End shape | Sends/1,000 | Element changed | Revenue | Cost |
 |---|---|---|---|---|---|---|---|---|---|---|
 
 ## Outlier teardowns
-- Per outlier and its weak sibling: link, date, length, first frame, words on screen, topic second, words per second, visual changes (first 15 s / total), re-hook times, ending type, comment themes, what carried it.
+- Per outlier and its weak sibling: link, date, the fields of [retention-playbook.md](retention-playbook.md) §4, what carried it.
 
 ## Analytics access
-- Per platform: connector or API / creator-studio session the human opened (read-only) / screenshots from the human:
+- Per platform: connector or API / human-opened studio session (read-only) / screenshots:
 
 ## Dated reminders
 | Date | What | Done |

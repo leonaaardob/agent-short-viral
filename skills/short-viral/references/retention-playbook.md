@@ -1,6 +1,6 @@
 # Retention playbook: measure, copy the execution, cut
 
-[viral-short-method.md](viral-short-method.md) decides what the video says and in which order. This file adds the execution and measurement layer: reading the right numbers, finding the second where a video breaks, copying an outlier's rhythm and not only its idea, and cutting every second that doesn't earn its place. It never overrides the method's content rules.
+Channel mode (ad mode keeps §1–3 and §6–7; the rest is [ad-mode.md](ad-mode.md)). [viral-short-method.md](viral-short-method.md) decides what the video says and in which order; this file adds execution and measurement: the right numbers, the second a video breaks, an outlier's rhythm, cutting every second that doesn't earn its place. It never overrides the method.
 
 Built from practitioners' and platforms' own words, rewritten: Jenny Hoyos (Creator Science podcast, 2023-10; YouTube blog, 2025-01-28), Kane Kallaway (posts and videos, 2025), Paddy Galloway (5,400-Short study, 2023-04; outlier thread, 2024-08), MrBeast's internal production guide (leaked 2024), and dated platform pages. Numbers from one creator's channel are marked as such: indicative, never promised.
 
@@ -45,7 +45,7 @@ Copying the idea without the rhythm is the most common reason a "copied" format 
 
 - **Sources**: Monid transcripts (`/free/tiktok/transcript`, `/free/youtube/transcript`) for words and timings; comments (`/free/tiktok/comments`, `/free/youtube/comments`) for the moment people quote and react to. Watch the video itself when the runtime can (browser or video input), pausing to time each change. Without viewing, mark visual fields unknown; never guess them.
 - **Fields**: length; first frame (subject, motion, text); words on screen in frame one; words spoken in the first 3 s; second the topic is named; words per second (spoken words ÷ speaking seconds); visual changes in the first 15 s and in total (cut, new angle, close-up, new object, counter change); on-screen text (always on? where?); sound (music, effects on cuts, silences); re-hook times; counter or mechanism; ending type (abrupt payoff, question, loop); comment themes.
-- **What carried it**: name the one or two differences from the weak sibling. Keep the packaging as close as possible and change the idea with a twist; find which element actually carried the outlier (Galloway, 2024).
+- **What carried it**: name the one or two differences from the weak sibling. Keep the packaging (rhythm, format, length, on-screen structure) as close as possible and change the content (idea, images, words) with a twist; find which element actually carried the outlier (Galloway, 2024).
 - **Beat map**: the new episode copies the outlier's timing within about 10%: topic second, words per second, visual-change count, re-hook times, length. Content, images and words stay new ([monetization-rules.md](monetization-rules.md): originality). Switching to the outlier's beat map counts as one change (the rhythm) for the method's one-change rule; after that, test one beat-map parameter at a time.
 
 ## 5. Hook: image first, alignment, variants
@@ -60,7 +60,7 @@ Copying the idea without the rhythm is the most common reason a "copied" format 
 ## 6. Pace: every second earns its place
 
 - One creator cut one second and a Short went from 83% to 88% viewed (Hoyos). On 30 s, one second is about 3% of the video.
-- **Dead air**: the hook line starts at 0.0 s; remove silences between lines, keeping only intentional pauses (e.g. ~0.3 s before the biggest hit); trim each generated clip's slow start and end (settling motion, frozen first frames) before assembly. Scan the final mix with ffmpeg `silencedetect` (about −35 dB, 0.25 s) and remove every gap that isn't intentional.
+- **Dead air**: the hook line starts at 0.0 s; remove silences between lines, keeping only intentional pauses (e.g. ~0.3 s before the biggest hit, or a hold the beat map lists); trim each generated clip's slow start and end (settling motion, frozen first frames) before assembly. Scan the final mix with ffmpeg `silencedetect` (about −35 dB, 0.25 s) and remove every gap that isn't intentional.
 - **Visual change**: a generated clip is a generation unit, not a shot. Plan new visual information (cut, angle, close-up, new object, counter change) at the rate measured in the teardown. Without a teardown, aim for a change every ~2–4 s in the first 15 s: a common practitioners' norm, no primary source; MrBeast's guide asks for quick scene changes and no dull moments. Cut inside clips or use multi-shot generations ([cinematic-direction.md](cinematic-direction.md)). The first shot moves; no static establishing shot.
 - **Words per second**: match the outlier's; set the TTS rate accordingly and listen once at final speed.
 - **Language**: reading level of a 10–11-year-old (Hoyos checks hers with a readability tool); short active sentences of varied length; link beats with "but", "so", "therefore", never "and then" (Kallaway); replace "let's get started" with a causal line.
@@ -68,14 +68,14 @@ Copying the idea without the rhythm is the most common reason a "copied" format 
 
 ## 7. Captions and on-screen text
 
-- Burn word-synced captions for the whole voice, 1–5 words at a time, high contrast, inside the vertical safe zone (x 72–1008, y 140–1700 on 1080×1920; keep clear of the bottom ~220 px and the right-side buttons). Over 30% of surveyed TikTok users watch sound-off (TikTok Creator Academy), and many Reels play muted.
+- Burn word-synced captions for the whole voice, 1–5 words at a time (the phone-UGC look uses 3–7 words per beat, [photoreal-character.md](photoreal-character.md) §8), high contrast, inside the vertical safe zone (x 72–1008, y 140–1700 on 1080×1920; keep clear of the bottom ~220 px and the right-side buttons). Over 30% of surveyed TikTok users watch sound-off (TikTok Creator Academy), and many Reels play muted.
 - Captions and counters never collide; the twist number still goes big and centered (method).
 - Don't switch on platform auto-captions over burned ones; keep the SRT for uses that need a separate file.
 
 ## 8. Endings, length, re-hooks
 
 - End abruptly on the payoff or the final question; nothing after it: no outro, recap, logo or "follow for more" (MrBeast: abrupt endings protect retention). The call to action goes in the caption or pinned comment.
-- Under ~30 s, design a loop: the last line or image leads back into the first.
+- Which ending: a series episode ends on its question or the planted next episode; a standalone under ~30 s loops (the last line or image leads back into the first); otherwise the payoff.
 - **One master, platform cuts**: the TikTok payout cut keeps the 61 s floor ([monetization-rules.md](monetization-rules.md)) and earns it; YouTube Shorts and Reels get the shortest cut that keeps the story (one creator's YouTube hits ran ~34 s, while TikTok rewards denser videos: Hoyos, 2023). Each cut is judged on its own platform's metric.
 - **Re-hooks**: from about 45 s, a new question, stake or reveal every ~15–20 s, not only at the midpoint; each one answers the previous question and opens the next.
 
@@ -92,12 +92,12 @@ On the final file of each platform cut:
 3. No unintended silence over 0.25 s.
 4. Density: every second brings something new (image, word, number); otherwise cut or replace it.
 5. Visual-change count and timings match the beat map.
-6. First-fifth test and muted test (method).
+6. First-fifth test and muted test (method). No person for the expectation or newcomer test: a cold read in a fresh context, flagged as weaker.
 7. Captions readable, in the safe zone, never under platform buttons.
 8. Nothing after the payoff or question; length right for this platform's cut.
 
-## 11. After publishing
+## 11. After publishing: judge and iterate
 
-- Read and log per §1–2 at 24 h and 7 d; diagnose per §3; carry one fix into the next episode.
+- Read and log per §1–2 at 24 h and 7 d, plus comments answering the question, followers gained and revenue per route (payout, affiliate, leads, deals); diagnose per §3; carry one fix into the next episode. The verdict is revenue per episode and per production hour, at equal age; section 5 of [viral-short-method.md](viral-short-method.md) wins. Ad mode is judged on the brand's numbers ([ad-mode.md](ad-mode.md)).
 - On YouTube, cut a slow part after publishing in the Studio editor when it offers it, rather than re-uploading (Hoyos trims her Shorts there).
 - Every teardown, curve and fix goes into the state, so the next script starts from evidence.

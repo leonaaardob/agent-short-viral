@@ -11,7 +11,7 @@ Pick from the preflight capabilities, budget, time and what the human accepts to
 | Screen capture | Screen recording | Games, software, demos, tutorials |
 | Mixed | Both | Filmed shots plus generated inserts |
 | Animated story | Image and video generation, ffmpeg | Narrative series in a fixed animation style: [story-animation.md](story-animation.md) |
-| Hyperreal AI person | Image and video generation, TTS, ffmpeg | UGC-style demos, AI presenter or avatar: [hyperreal-ugc.md](hyperreal-ugc.md) |
+| Photoreal AI person | Image and video generation, TTS, ffmpeg | AI presenter, avatar, realistic scenes: [photoreal-character.md](photoreal-character.md); ads: [ad-mode.md](ad-mode.md) |
 | Explainer | Image and/or video generation, TTS, ffmpeg with text overlays | Science, data, money, maps, how things work: [explainer-animation.md](explainer-animation.md) |
 
 Retention mechanics are identical on every route: result-first hook, counters, re-hook, planted twist, final question.
@@ -22,7 +22,7 @@ Retention mechanics are identical on every route: result-first hook, counters, r
 - Four official Meta texts, unmodified, in [sources/meta/](sources/meta/): [muse-image-2-skill.md](sources/meta/muse-image-2-skill.md), [muse-image-2-model-doc.md](sources/meta/muse-image-2-model-doc.md), [muse-video-2-skill.md](sources/meta/muse-video-2-skill.md), [muse-video-2-model-doc.md](sources/meta/muse-video-2-model-doc.md). Sources: https://dev.meta.ai/docs/skills/image-generation.md, https://dev.meta.ai/docs/muse-image.md, https://dev.meta.ai/docs/skills/muse-video-2-guide.md, https://dev.meta.ai/docs/muse-video.md (published 2026-12-16).
 - Before the first generated episode, install them as agent skills from these copies (with consent, as for any third-party text) or read them in place; verify they are found or readable.
 - Directing craft and the take workflow for every generated shot: [video-shot-direction.md](video-shot-direction.md); artistic judgment and length planning: [cinematic-direction.md](cinematic-direction.md).
-- No image or video prompt goes out without the model's skill read and applied: timed beats; named dialogue, word for word; reference images named by tag; on-screen text spelled out. Video: one request = one clip of 4–30 s, ~10 s is the sweet spot; chain longer sequences by continuation.
+- No image or video prompt goes out without the model's skill read and applied: timed beats; named dialogue, word for word; reference images named by tag; scene text (a sign, a label) spelled exactly and checked on frames; every number, counter and caption added in editing; prompts in English, spoken lines in the audience's language. Video: one request = one clip of 4–30 s, ~10 s is the sweet spot; chain longer sequences by continuation.
 
 ## Video quota budget
 
@@ -50,6 +50,6 @@ Retention mechanics are identical on every route: result-first hook, counters, r
 - One final video per platform cut, captions burned in (don't switch platform auto-captions on over them; they also get numbers wrong), plus the SRT for any use that needs a separate file.
 - Recommended title: first caption line on TikTok (no title field); title field on YouTube Shorts.
 - Caption and pinned comment aligned with the video's exact final question; a caption asking something else kills comment answers.
-- Reminders: audience setting ("made for kids" only if the content targets children); AI label; paid-partnership disclosure if any; pin the comment (long press); change nothing else between episodes.
+- Reminders: audience setting ("made for kids" only if the content targets children); pin the comment (long press); change nothing else between episodes.
 - Human on phone: send each pack element as its own block, in the order the app asks.
 - Publish yourself only within the autonomy level granted for that account ([platform-connection.md](platform-connection.md)); below it, wait for an explicit green light on that exact post.

@@ -10,12 +10,12 @@
 - **Candidates**: at most three. At least one must be producible with the human's own assets (skills, characters, product, place, existing universe). An uncopyable angle beats a proven format without one.
 - **Grid**: score each niche /10 on the same weighted grid; show per-criterion scores with the evidence for each.
   - Double weight (missing demand can't be fixed by execution): format–market fit; proven recent outlier.
-  - Single weight: rule repeatable in one sentence; natural built-in counter; infinite series without reinventing the concept; one episode/day sustainable with available tools and time; monetization reachable at the target format for this account (eligibility, country); competition and saturation; defensible own angle.
-- **Knock-outs** (reject outright): no counter or numeric stake; no series beyond five episodes; length impossible above the monetization floor; requires an asset the human lacks; break-even needs an outlier every time; personal exposure the human refuses.
-- **Five concepts** per retained niche, each with rule, counter and twist. A niche without five obvious episodes is an idea, not a series.
+  - Single weight: rule repeatable in one sentence; natural built-in counter or progression; infinite series without reinventing the concept; one episode/day sustainable with available tools and time; monetization reachable at the target format for this account (eligibility, country); competition and saturation; defensible own angle.
+- **Knock-outs** (reject outright): no counter, numeric stake or episode-to-episode progression; no series beyond five episodes; length impossible above the monetization floor; requires an asset the human lacks; break-even needs an outlier every time; personal exposure the human refuses.
+- **Five concepts** per retained niche, each with rule, counter or progression, and twist. A niche without five obvious episodes is an idea, not a series.
 - **Recommend** one niche with a one-sentence reason; the human decides. Their choice may override the top score and becomes the series constraint.
-- **Validate by the external judge**: three published episodes, one element changed at a time; compare 3-second retention and percent watched at equal length. If all three stay below the reference outliers, propose a pivot with the numbers instead of continuing by inertia.
-- **Re-examine** when an episode explodes or three stagnate: fetch the niche accounts' new outliers before proposing what's next; yesterday's winner saturates fast.
+- **Validate by the external judge**: five published episodes read at 7 days, one change at a time; compare the hook metric ([retention-playbook.md](retention-playbook.md) §1) and percent watched at equal length. If all five stay below the reference outliers, propose a pivot with the numbers instead of continuing by inertia.
+- **Re-examine** when an episode explodes or five stagnate: fetch the niche accounts' new outliers before proposing what's next; yesterday's winner saturates fast.
 
 ## Idea by outlier
 
@@ -25,7 +25,7 @@ Apply section 1 of [viral-short-method.md](viral-short-method.md) in full; the l
 - Take five accounts that target the same audience as the human (not necessarily the same topic) and find the video that beats their usual median, not the biggest video of a big account. 3,000 → 150,000 says something; 1M → 1.2M says nothing.
 - Also watch a weak video from the same account on the same topic. The difference is the mechanism to extract.
 - Adapt the mechanism to another context; never copy the script. Mechanisms travel across niches; examples don't.
-- Score each concept on rule in one sentence, natural counter, twist, production cost; recommend one episode. The human decides taste, not method.
+- Score each concept on rule in one sentence, natural counter or progression, twist, production cost; recommend one episode. The human decides taste, not method.
 
 ## Outlier ratio
 

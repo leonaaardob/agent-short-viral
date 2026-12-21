@@ -7,7 +7,7 @@ Every connection: official platform or aggregator flow; explicit consent; the hu
 ## Routes per platform
 
 - **Instagram, Facebook, Threads**: native Meta connectors when the runtime has them. Instagram: reel publishing and scheduling, comment replies and hiding, insights. Facebook: Pages and professional profile, publishing, comments, moderation, insights, revenue. Threads: publishing, replies, insights.
-- **TikTok, YouTube**: no direct native connector assumed (as of 2026-12-17). Connected route = free-tier publishing aggregator via official OAuth. Re-check its scope on the official pricing page before proposing; free tiers move. Never propose or install a paid aggregator; Monid is the skill's only paid exception and it is for research, not publishing. If the free tier doesn't cover the platforms, cadence or actions needed: manual mode, no upsell.
+- **TikTok, YouTube**: no direct native connector assumed (as of 2026-12-17). Connected route = free-tier publishing aggregator via official OAuth. Re-check its scope on the official pricing page before proposing; free tiers move. Never propose or install a paid aggregator; Monid is research, not publishing, and its free tools cost nothing ([monid-setup.md](monid-setup.md)). If the free tier doesn't cover the platforms, cadence or actions needed: manual mode, no upsell.
 - **YouTube analytics and research**: vidIQ only if a free tier already exists in the environment; never propose a subscription. It doesn't publish.
 - **No connected route possible or accepted**: manual mode, full ready-to-paste pack, the human posts. Manual is never a failure: it is autonomy level 0.
 
@@ -44,6 +44,8 @@ Safety nets: set a dated reminder on day 13 after signup to re-check in Billing 
 
 ## Management autonomy levels
 
+Publishing and comments only; the rest of autonomy: [SKILL.md](../SKILL.md).
+
 - **0, manual**: you prepare everything; the human publishes and replies. No connection needed.
 - **1, assisted drafts**: accounts connected read + draft; you schedule; the human approves each post.
 - **2, delegated publishing**: you publish and schedule alone within the approved calendar and format; comments as approved drafts; report after each post with the live link.
@@ -58,6 +60,6 @@ Free aggregators cover publishing, scheduling and analytics, not replying or mod
 - **Before each post**: right account verified; format and length compliant with the paying platform; AI label on where exposed; caption and pinned comment aligned with the final question; nothing changed off-plan.
 - **After each post**: verify it's live, fetch the link, write it to the state, read first metrics at the planned time. A scheduled post isn't published until a live link exists.
 - **Human pace**: never bursts of posts, comments or follows to catch up. Respect platform and aggregator limits; a refusal or warning stops the series and goes to the human.
-- **Where the login happens**: a cloud runtime posts from a data-center IP, and a platform login typed into the agent's cloud browser can trip the platform's risk controls (the strictest platforms treat it as a suspicious device). Publish through the platform's or aggregator's official API, never by logging into the app in the cloud browser. If no API route exists, the human posts from their own device with the manual pack. Unofficial third-party bridges that need the account's credentials are never used on the main account. Reading analytics in a creator-studio session the human already opened in the runtime's browser is fine, read-only, never signing in yourself ([retention-playbook.md](retention-playbook.md) §2).
+- **Where the login happens**: never type a platform login yourself (cloud logins trip risk controls). Publish through the official or aggregator API; else, if the human turned browser publishing on, in a studio session they opened in the runtime's browser: screenshot the filled form before Publish, stay within the level, stop and hand over on expiry, captcha or security check; else the manual pack. Never use third-party bridges that need the account's credentials on the main account. Analytics in such a session: read-only ([retention-playbook.md](retention-playbook.md) §2).
 - **Broken connections**: tokens expire. Name the account, the blocked action and the single reconnection action for the human; meanwhile manual mode without breaking the calendar.
 - **Revocation**: the human can cut any access anytime; tell them where, and continue manually without argument.

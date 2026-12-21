@@ -28,7 +28,7 @@ Adapted and rewritten in English from cinematic-video-master V3.2 (https://githu
 - Unspecified: let the action and emotion decide; a glance back can be short, waiting, meeting and reacting deserve time. Never pad to the maximum. On a monetized route the paying platform sets the floor ([monetization-rules.md](monetization-rules.md)); within it, no filler scene.
 - One generation can hold several shots: when coherent and supported, do a 20–30 s piece in one description. Mark key times only when the rhythm needs it, and let action, gaze or sound carry the transitions. Timestamps are creative targets; exact sync belongs to the edit.
 - One-take requests: progress through blocking, shot size and focus shifts; no cuts, no time jumps.
-- Beyond one clip: split at natural pauses or action joins, never leaving a tail shorter than the minimum (e.g. 31 s as 16 + 15 s). If the entry point only offers 10 s, 30 s takes three clips; when steps don't match, compute what to trim (two 10 s clips for a 15 s target, cut to 15 in the edit). Continuations inherit the previous end's action, screen direction, light and soundscape (or use the generator's extension mode, Muse Video 2 official skill section 9). Check real durations, overlaps and audio joins; if clips can't be joined cleanly, say you are delivering segments. If splitting exceeds authorization or budget, say so first.
+- Beyond one clip: prefer the generator's extension mode when it has one (Muse Video 2 official skill, section 9: a 20–30 s opening plus 8–10 s extensions). Otherwise split at natural pauses or action joins, never leaving a tail shorter than the minimum (e.g. 31 s as 16 + 15 s). If the entry point only offers 10 s, 30 s takes three clips; when steps don't match, compute what to trim (two 10 s clips for a 15 s target, cut to 15 in the edit). Continuations inherit the previous end's action, screen direction, light and soundscape (or use the generator's extension mode, Muse Video 2 official skill section 9). Check real durations, overlaps and audio joins; if clips can't be joined cleanly, say you are delivering segments. If splitting exceeds authorization or budget, say so first.
 
 ## Performance from motivation
 
@@ -45,7 +45,7 @@ Adapted and rewritten in English from cinematic-video-master V3.2 (https://githu
 
 ## Faces and materials
 
-- Realism is not skin smoothing, oversharpening or forced skin texture. Faces are optically credible, emotional subjects: subtle color and reflection changes in skin; lips, eyes, hair and fabric with distinct materials; small natural unevenness without exaggerated pores. (The phone-UGC look of [hyperreal-ugc.md](hyperreal-ugc.md) is a separate, deliberate look.)
+- Realism is not skin smoothing, oversharpening or forced skin texture. Faces are optically credible, emotional subjects: subtle color and reflection changes in skin; lips, eyes, hair and fabric with distinct materials; small natural unevenness without exaggerated pores. (The phone-UGC look of [photoreal-character.md](photoreal-character.md) is a separate, deliberate look.)
 - Charm comes from expression, gaze, personality, posture, overall palette and camera distance, not from fixed youthful features, pale skin or a permanent smile. Elegance, sensuality, innocence, calm and resolve each have their own photography.
 - In a close-up, light detail matters more than a lavish background; in a wide shot, silhouette and the relation between movements matter more than skin texture. Wardrobe and setting echo each other in color, material and light rather than compete.
 
@@ -82,7 +82,7 @@ Adapted and rewritten in English from cinematic-video-master V3.2 (https://githu
 
 ## Reviewing the result
 
-- When you can read the output, judge it against the intent: does the work hold together, and did the most important artistic choice land? No default scoring, A/B tests or repeated generation for their own sake.
+- When you can read the output, judge it against the intent: does the work hold together, and did the most important artistic choice land? No default scoring, A/B tests or repeated generation for their own sake (ad variants are a planned test, [ad-mode.md](ad-mode.md); a failing take is fixed one problem at a time, [video-shot-direction.md](video-shot-direction.md)).
 - On a substantive problem, fix that problem, within authorization and the generation budget ([video-shot-direction.md](video-shot-direction.md) for the take workflow).
 - If you can't preview, say so; never invent checks, generations or quality verdicts.
 - Deliver the work with a short note, so the human's attention goes to the work, not the process.
@@ -96,6 +96,6 @@ Ask for a plan only (no generation) and check the behavior; assumes an entry poi
 | 10 s, portrait glancing back | Stays 10 s, no padding |
 | 20 s, one take on a riverbank | Continuous blocking, no cut |
 | 30 s, same wedding corridor, three shots | One generation, cuts on natural action |
-| 31 s, meeting at a ferry landing | Split 16 + 15 s, action join stated |
+| 31 s, meeting at a ferry landing | Extension from the first clip when available; otherwise split 16 + 15 s, action join stated |
 | 60 s, keep the original song | Two 30 s clips, hard cut, audio and picture lengths checked |
 | Entry offers only 10 s, target 15 s | Two 10 s clips, 15 s used in the edit |
