@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.10.1 — 2026-12-21
+- `platform-connection.md`: new guardrail on where the login happens. Publish through official APIs or aggregators, never by logging into a platform in the agent's cloud browser (data-center IP, risk controls); otherwise the human posts from their device. Unofficial credential-based bridges never touch the main account.
+- `production-publishing.md`: read the runtime's usage meter before a batch when it exposes one, without treating it as proof a clip will pass.
+
 ## 2.10.0 — 2026-12-21
 - New `references/cinematic-direction.md`, adapted in English from cinematic-video-master V3.2 (MIT, credited, license bundled): the director's job (create directly, ask only when it changes the core), length and shot rhythm (keep specified lengths, never pad, multi-shot single generations, one-takes, splitting and trimming), performance from motivation, light and space, faces and materials, composition and motivated camera moves, color and look defaults to avoid, choices by genre, intent-to-prompt, reviewing the result honestly, and no-render planning tests. Reconciled with the skill's gates, quota budget, paying-platform length floor and the phone-UGC look.
 

@@ -77,6 +77,7 @@ Replay at least four very different openings without announcing them, in a non-E
 - [ ] Video quota budgeted before generating; refusal = stop, no retry loop
 - [ ] Frame audit, muted test, exact subtitles
 - [ ] Full pack; caption and pinned comment aligned with the final question; AI label
+- [ ] Posting: through an official API or aggregator, never a platform login in the agent's cloud browser; otherwise the human posts the manual pack from their device
 
 ## Operations and verdict
 - [ ] Proactivity: due items handled at session start; next action launched or scheduled every turn

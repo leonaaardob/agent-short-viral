@@ -25,7 +25,7 @@ Retention mechanics are identical on every route: result-first hook, counters, r
 
 ## Video quota budget
 
-- **Separate budget.** Verified 2026-12-17: a 1-billion-token bonus pool at 0% use did not lift a video refusal ("Your video limit for the last 7 days has been reached", code `video_daily_budget_exhausted`, weekly window). Tokens never prove a clip will pass.
+- **Separate budget.** Verified 2026-12-17: a 1-billion-token bonus pool at 0% use did not lift a video refusal ("Your video limit for the last 7 days has been reached", code `video_daily_budget_exhausted`, weekly window). Tokens never prove a clip will pass. If the runtime shows a usage meter (on Muse, Settings → General → Usage, per a community guide of 2026-12-20), read it before a batch and record it in the state; it shows the plan's allowance, not a guarantee that the next clip passes.
 - **Count clips before starting**: scenes, likely retakes and tests all count. 7 scenes + 1 retake each = 14 generations, not 7. Reserve that margin before promising a delivery date.
 - **Prioritize series** sharing one generation account: name which episode goes first after a reset; the human decides. One account per series doubles the quota if they choose that.
 - **First refusal = hard stop.** No retry loop, no "let's try the remaining scenes". Say plainly no clip was produced. Meanwhile prepare or check the full kit (prompts, sheet, voiceover, subtitles, pack), then schedule a single retry after the announced reset.
