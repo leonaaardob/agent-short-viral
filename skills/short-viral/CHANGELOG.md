@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.1.0 — 2026-12-21
+- **Dead air in every retention diagnosis**: before naming a cause, the agent maps the episode's master with the new read-only `scripts/dead-air.py` (voice start, voice gaps over 0.25 s from the voice stem or from voice-activity detection on the mix, frozen and black stretches) and sets each curve drop beside what happens at that second; beat-map holds are marked intended. New hard rule in SKILL.md, step in `retention-playbook.md` §3; §6, §10, production, checklist, state template (master and voice-stem paths) and preflight (`faster_whisper`) updated.
+- Without the master, the agent downloads the published video from the studio's own download button in a session the human opened, else asks for the file. A fault in a published video is fixed in the next episode: the agent proposes the cut and never re-edits the live video.
+- **Measured** on a trap video with known faults (late voice start, a voice gap hidden under music, a full silence, a frozen image, an intended hold) and 73 agent runs: the 3.0.0 text found 35% of faults with Haiku when the file was not pointed out (the plain `silencedetect` on the mix misses gaps under music); 3.1.0 found 100% in 18 of 18 runs (Haiku and Sonnet, with and without a voice stem) and flagged no intended pause. On the retention-diagnosis scenario, blind judges (Opus, Sonnet) preferred 3.1.0 over 3.0.0 in 15 of 18 comparisons. Defects the map finds are all removed in the next episode, besides its one tested change.
+
 ## 3.0.0 — 2026-12-21
 Reorganised around two declared modes and a shared core, measured against 2.12.0 before release.
 - **Modes**: channel (grow and monetize an account) or ad (UGC videos that sell a product, the human's or a brand's that contacted the human). Inferred at first contact, asked only when both fit, written in the state; a later switch is a pivot. Routing table grouped by core, channel mode, ad mode and shared crafts.

@@ -19,7 +19,7 @@
 
 The target runtime is an agent with a computer. Verify; never assume.
 
-1. **Machine**: run `sh scripts/preflight.sh <work_dir>` from the skill root. It prints JSON: `ffmpeg`, `ffprobe`, filters `loudnorm` / `drawtext` / `subtitles`, `python3`, `node`, `npm`, `curl`, `monid_cli`, `whisper` (speech-to-text), a writable work dir with free space, and network reach (web, Monid API, TikTok, YouTube). Read-only; it installs nothing.
+1. **Machine**: run `sh scripts/preflight.sh <work_dir>` from the skill root. It prints JSON: `ffmpeg`, `ffprobe`, filters `loudnorm` / `drawtext` / `subtitles`, `python3`, `node`, `npm`, `curl`, `monid_cli`, `whisper` (speech-to-text), `faster_whisper` (voice-activity detection), a writable work dir with free space, and network reach (web, Monid API, TikTok, YouTube). Read-only; it installs nothing.
 2. **Agent tools**: inventory your own tool list (not visible from a shell): image generation, video generation, text-to-speech, web search/fetch, browser automation, scheduler (cron, routines, reminders), secrets form or vault, persistent files or memory, platform connectors (Meta, aggregators, MCP), Monid connector or MCP.
    - Never spend video quota to test video generation. Seeing the tool and its documented limits is enough.
 3. **Record** the result in the state's *Capabilities* section with the date.
@@ -39,6 +39,7 @@ Fix: *Install* = you install it with consent, then re-run the preflight. *Connec
 | `ffmpeg` / `ffprobe` | Final assembly, −15 LUFS loudness, frame audit, duration check | Install (system package manager) | Assets plus an edit sheet (timecodes, overlays, levels) | "I need ffmpeg to assemble your videos myself. Shall I install it now?" |
 | `drawtext` or `subtitles` filter | Burned-in counters and captions | Install a full ffmpeg build | Text as PNG images composited with `overlay`; SRT for the platform | none if the fallback works |
 | `whisper` (speech-to-text) | Audit of generated voices (intelligibility, timing) | Install (e.g. `pip install openai-whisper` or a whisper.cpp build) | Report voiceover as unverified by ear | none |
+| `faster-whisper` (Python package) | Dead-air map of a file without a voice stem (gaps hidden under music) | Install (`pip install faster-whisper`) | Keep each episode's voice stem; without it, report gaps under music as unchecked | none |
 | `node` / `npm` | Monid CLI | Install, or use Monid MCP | Monid MCP or connector | none |
 | Monid | Large-scale outlier data | Connect: [monid-setup.md](monid-setup.md) | Web or manual research, smaller sample; never an analytics connector instead | "To find what really works in your niche, I use Monid (free). Shall we set it up now? I start researching meanwhile." |
 | Platform connector or aggregator | Publishing, scheduling, comments, analytics | Connect: [platform-connection.md](platform-connection.md) | Ready-to-post pack, autonomy level 0 | "Let's connect your account so I can publish and read your numbers. Shall we do it now? Until then I'll give you ready-to-post packs." |

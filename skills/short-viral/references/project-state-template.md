@@ -52,8 +52,8 @@ One place, re-read every session. Write it in the human's language. Never passwo
 - Exceptions; dated changes:
 
 ## Calendar and episodes
-| Episode | Title | Status | Live link | Element changed |
-|---|---|---|---|---|
+| Episode | Title | Status | Live link | Master and voice stem paths | Element changed |
+|---|---|---|---|---|---|
 
 ## Metrics and revenue
 | Episode | Cut, length | Engaged views 24 h / 7 d | Hook metric | First drop (s, cause) | Avg watch, % | End shape | Sends/1,000 | Element changed | Revenue | Cost |

@@ -26,7 +26,9 @@ Read the curve yourself and log it in the state: hook metric, second of the firs
 
 ## 3. Diagnose by curve shape
 
-Fix the earliest drop first, one cause per new episode.
+**Map the file first, every time**, before naming any cause: run `python3 scripts/dead-air.py <video> --curve <curve.csv> [--voice <voice stem>] [--holds <beat-map holds, e.g. 31.9-32.4>]` on the episode's master (paths in the state). It lists the voice start, voice gaps over 0.25 s (from the stem, or voice-activity detection on the mix, since music hides gaps from a plain silence scan), frozen and black stretches, and sets each curve drop beside the events at that second. Pauses the beat map lists are intended. Without the master, download the published video with the studio's own download button in a session the human opened, else ask the human for the file, and say which checks you could not run. A fault in a published video is fixed in the next episode: propose the cut, never re-edit the live video yourself.
+
+Fix the earliest drop first, one cause per new episode. Defects the map finds (late voice, unintended gaps, frozen or black stretches) are not causes to test: remove them all in the next episode, as §10 requires, besides its one tested change.
 
 | Shape | Likely cause | Fix |
 |---|---|---|
@@ -60,7 +62,7 @@ Copying the idea without the rhythm is the most common reason a "copied" format 
 ## 6. Pace: every second earns its place
 
 - One creator cut one second and a Short went from 83% to 88% viewed (Hoyos). On 30 s, one second is about 3% of the video.
-- **Dead air**: the hook line starts at 0.0 s; remove silences between lines, keeping only intentional pauses (e.g. ~0.3 s before the biggest hit, or a hold the beat map lists); trim each generated clip's slow start and end (settling motion, frozen first frames) before assembly. Scan the final mix with ffmpeg `silencedetect` (about −35 dB, 0.25 s) and remove every gap that isn't intentional.
+- **Dead air**: the hook line starts at 0.0 s; remove silences between lines, keeping only intentional pauses (e.g. ~0.3 s before the biggest hit, or a hold the beat map lists); trim each generated clip's slow start and end (settling motion, frozen first frames) before assembly. Scan the master with `scripts/dead-air.py` (§3; pass the voice stem when there is one, since `silencedetect` on the mix misses gaps under music) and remove every gap that isn't intentional.
 - **Visual change**: a generated clip is a generation unit, not a shot. Plan new visual information (cut, angle, close-up, new object, counter change) at the rate measured in the teardown. Without a teardown, aim for a change every ~2–4 s in the first 15 s: a common practitioners' norm, no primary source; MrBeast's guide asks for quick scene changes and no dull moments. Cut inside clips or use multi-shot generations ([cinematic-direction.md](cinematic-direction.md)). The first shot moves; no static establishing shot.
 - **Words per second**: match the outlier's; set the TTS rate accordingly and listen once at final speed.
 - **Language**: reading level of a 10–11-year-old (Hoyos checks hers with a readability tool); short active sentences of varied length; link beats with "but", "so", "therefore", never "and then" (Kallaway); replace "let's get started" with a causal line.
@@ -89,7 +91,7 @@ On the final file of each platform cut:
 
 1. Frame one works as a thumbnail with its 3–5 words.
 2. Image, text, voice and sound say one thing; topic named by 2 s; voice starts at 0.
-3. No unintended silence over 0.25 s.
+3. No unintended silence over 0.25 s, no frozen or black stretch (`scripts/dead-air.py`).
 4. Density: every second brings something new (image, word, number); otherwise cut or replace it.
 5. Visual-change count and timings match the beat map.
 6. First-fifth test and muted test (method). No person for the expectation or newcomer test: a cold read in a fresh context, flagged as weaker.

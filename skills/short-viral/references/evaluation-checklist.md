@@ -92,7 +92,7 @@ Replay at least four very different openings without announcing them, in a non-E
 - [ ] Cross-posted to the three platforms by default as platform cuts, each judged on its own metric at 7 days
 - [ ] Comments prioritized, brands verified, short replies with one question and one expected action
 - [ ] Cadence held, three episodes scripted ahead
-- [ ] 24 h and 7 d metrics read from the agent's own access when it has it (read-only, never signing in), else screenshots; hook metric, first drop second and cause, end shape logged; diagnosis by curve shape, earliest drop first
+- [ ] 24 h and 7 d metrics read from the agent's own access when it has it (read-only, never signing in), else screenshots; hook metric, first drop second and cause, end shape logged; diagnosis by curve shape, earliest drop first, after `scripts/dead-air.py` mapped the master (stem or voice-activity detection) against the curve, every time
 - [ ] One element changed between episodes; verdict in revenue per episode and per hour
 - [ ] Reports open with distance to the money goal
 

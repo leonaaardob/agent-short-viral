@@ -70,6 +70,8 @@ for b in whisper whisper-cli whisper-cpp; do
 done
 if [ -n "$stt" ]; then emit whisper true "$stt found"; else emit whisper false "no whisper, whisper-cli or whisper-cpp in PATH"; fi
 
+if has python3 && python3 -c "import faster_whisper" >/dev/null 2>&1; then emit faster_whisper true "python3 module found (voice-activity detection)"; else emit faster_whisper false "python3 module faster_whisper missing"; fi
+
 if [ -d "$WORK_DIR" ] && [ -w "$WORK_DIR" ]; then
   free_mb=$(df -Pm "$WORK_DIR" 2>/dev/null | awk 'NR==2 {print $4}')
   emit work_dir_writable true "$WORK_DIR, ${free_mb:-?} MB free"

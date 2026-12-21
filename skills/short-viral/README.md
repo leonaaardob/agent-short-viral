@@ -15,6 +15,7 @@ The agent infers the mode at first contact, asks one closed question only when b
 ## Layout
 - `SKILL.md`: router (role, loop, reframe/sharpen, calibration, first contact with mode choice, hard rules with the single autonomy definition, proactivity, routing table grouped by core, channel mode, ad mode and shared crafts)
 - `scripts/preflight.sh`: read-only machine check, JSON output
+- `scripts/dead-air.py`: read-only dead-air map of a video (voice start and gaps, frozen and black stretches) set against the retention curve, JSON output
 - `references/`: one file per step, loaded on demand, including `viral-short-method.md` and `viral-series-method.md` (canonical content methods), `story-animation.md` (animated story series), `video-shot-direction.md` (directing any generated shot), `cinematic-direction.md` (creative judgment and length planning), `explainer-animation.md` (science, data and map explainers, covers), `retention-playbook.md` (analytics, curve diagnosis, outlier teardown, pace, captions, endings, judging episodes), `photoreal-character.md` (photorealistic AI characters, both modes) and `ad-mode.md` (UGC ads for the human's product or a brand: brief, script, formats, tests, the brand's judge)
 - `references/pstack/`: unmodified sharpen and reframe (MIT)
 - `references/sources/meta/`: unmodified Meta model docs

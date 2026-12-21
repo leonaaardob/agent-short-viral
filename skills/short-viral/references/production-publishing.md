@@ -40,7 +40,7 @@ Retention mechanics are identical on every route: result-first hook, counters, r
 - **Counters**: burned in at script values; big red centered number at re-hook and twist. If ffmpeg lacks `drawtext`, render text as PNG and composite with `overlay`.
 - **Pace**: trim each generated clip's slow start and end; plan visual changes at the beat-map rate, cutting inside clips when needed ([retention-playbook.md](retention-playbook.md) §4, §6).
 - **Captions**: word-synced captions burned in for the whole voice, inside the vertical safe zone (§7 of the playbook).
-- **Sound and length**: loudness ~−15 LUFS (`loudnorm`); remove every unintended silence at the start, between lines and at the end (`silencedetect`); one master edit, then one cut per platform: the TikTok payout cut keeps the 61 s floor, YouTube Shorts and Reels get the shortest cut that keeps the story (playbook §8).
+- **Sound and length**: loudness ~−15 LUFS (`loudnorm`); remove every unintended silence at the start, between lines and at the end (`scripts/dead-air.py`, playbook §6); keep the master and the voice stem, paths in the state; one master edit, then one cut per platform: the TikTok payout cut keeps the 61 s floor, YouTube Shorts and Reels get the shortest cut that keeps the story (playbook §8).
 - **Frame audit before delivery**: extract frames per scene; check character identity, readable counter, visible script action, planted twist, no stray element breaking the ending. Report failures plainly, including a voiceover you couldn't verify by ear.
 - **Muted test**: watch muted before publishing. If a twist detail shows too early or the hook isn't understood muted, fix it first.
 - **Retention check**: run the playbook's pre-publish check (§10) on each platform cut.
